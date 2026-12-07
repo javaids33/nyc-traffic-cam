@@ -1,14 +1,7 @@
 {
-  "generated_at": 1796077658,
+  "generated_at": 1796683662,
   "count": 976,
   "cameras": [
-    {
-      "id": "09afb231-ef10-470f-bf54-0f44fc2dc18f",
-      "name": "Pelham Shore Rd @ City Island Rd",
-      "lat": 40.864552,
-      "lng": -73.813781,
-      "is_online": true
-    },
     {
       "id": "bb9ce48d-0458-4493-89ad-ae51065b5796",
       "name": "Lincoln Tun Approach(Bet. 9Av & 10Av) @ W 33 St - 3.50",
@@ -21,6 +14,13 @@
       "name": "Narrows Rd South @ Hylan Blvd",
       "lat": 40.605488,
       "lng": -74.076704,
+      "is_online": true
+    },
+    {
+      "id": "1b3248f9-f26e-4f36-943f-b7a7731595fb",
+      "name": "QBB @ Crescent St",
+      "lat": 40.750889,
+      "lng": -73.940613,
       "is_online": true
     },
     {
@@ -52,17 +52,24 @@
       "is_online": true
     },
     {
-      "id": "1b3248f9-f26e-4f36-943f-b7a7731595fb",
-      "name": "QBB @ Crescent St",
-      "lat": 40.750889,
-      "lng": -73.940613,
-      "is_online": true
-    },
-    {
       "id": "0f5e11ff-0ecc-4622-a32e-bb80a6b2c1c6",
       "name": "Hylan Blvd @ Arden Ave",
       "lat": 40.529434,
       "lng": -74.161351,
+      "is_online": true
+    },
+    {
+      "id": "5c4582a7-6492-41ac-9bac-fa872878117b",
+      "name": "West st and Fulton",
+      "lat": 40.71303,
+      "lng": -74.014039,
+      "is_online": true
+    },
+    {
+      "id": "8a6bc417-4877-4ebe-8052-88c1b261baf1",
+      "name": "Central Park West @ 86 St",
+      "lat": 40.785302,
+      "lng": -73.969353,
       "is_online": true
     },
     {
@@ -80,17 +87,17 @@
       "is_online": true
     },
     {
-      "id": "5c4582a7-6492-41ac-9bac-fa872878117b",
-      "name": "West st and Fulton",
-      "lat": 40.71303,
-      "lng": -74.014039,
+      "id": "09afb231-ef10-470f-bf54-0f44fc2dc18f",
+      "name": "Pelham Shore Rd @ City Island Rd",
+      "lat": 40.864552,
+      "lng": -73.813781,
       "is_online": true
     },
     {
-      "id": "8a6bc417-4877-4ebe-8052-88c1b261baf1",
-      "name": "Central Park West @ 86 St",
-      "lat": 40.785302,
-      "lng": -73.969353,
+      "id": "f25384ea-9cb3-4202-b271-358e3cc67701",
+      "name": "Navy St @ Park Ave & Tillary St",
+      "lat": 40.696729,
+      "lng": -73.980375,
       "is_online": true
     },
     {
@@ -213,17 +220,10 @@
       "is_online": true
     },
     {
-      "id": "0bbea8bd-10f1-4126-b3c5-9e9432eab749",
-      "name": "Atlantic Ave @ Pennsylvania Ave",
-      "lat": 40.675787,
-      "lng": -73.896898,
-      "is_online": true
-    },
-    {
-      "id": "7d10cfbb-0465-4958-90fc-ddd5349d6635",
-      "name": "West St @ Canal St",
-      "lat": 40.725812,
-      "lng": -74.011063,
+      "id": "0ed1503d-23fc-4102-ada3-5d647a7b20cb",
+      "name": "Metropolitan Ave @ Marcy Ave",
+      "lat": 40.714062,
+      "lng": -73.954333,
       "is_online": true
     },
     {
@@ -234,17 +234,10 @@
       "is_online": true
     },
     {
-      "id": "16d86749-6ec5-4594-8ccc-56c9507fedc3",
-      "name": "Rockaway Blvd @ S. Conduit Ave",
-      "lat": 40.6668,
-      "lng": -73.779833,
-      "is_online": true
-    },
-    {
-      "id": "fa85ed07-ccc9-4dc7-97bd-fd55acc0a415",
-      "name": "Grand Central Pkwy NSR @ 79 St",
-      "lat": 40.76648,
-      "lng": -73.89041,
+      "id": "7d10cfbb-0465-4958-90fc-ddd5349d6635",
+      "name": "West St @ Canal St",
+      "lat": 40.725812,
+      "lng": -74.011063,
       "is_online": true
     },
     {
@@ -259,13 +252,6 @@
       "name": "C4-WST-03-Med_at_Vestry_St",
       "lat": 40.723031,
       "lng": -74.01141,
-      "is_online": true
-    },
-    {
-      "id": "0ed1503d-23fc-4102-ada3-5d647a7b20cb",
-      "name": "Metropolitan Ave @ Marcy Ave",
-      "lat": 40.714062,
-      "lng": -73.954333,
       "is_online": true
     },
     {
@@ -325,10 +311,31 @@
       "is_online": true
     },
     {
+      "id": "0bbea8bd-10f1-4126-b3c5-9e9432eab749",
+      "name": "Atlantic Ave @ Pennsylvania Ave",
+      "lat": 40.675787,
+      "lng": -73.896898,
+      "is_online": true
+    },
+    {
+      "id": "fa85ed07-ccc9-4dc7-97bd-fd55acc0a415",
+      "name": "Grand Central Pkwy NSR @ 79 St",
+      "lat": 40.76648,
+      "lng": -73.89041,
+      "is_online": true
+    },
+    {
       "id": "0ff541bf-1be1-4bbf-88c5-3a570541e7d2",
       "name": "Father Capodanno Blvd @ Sands LN",
       "lat": 40.590366,
       "lng": -74.066659,
+      "is_online": true
+    },
+    {
+      "id": "16d86749-6ec5-4594-8ccc-56c9507fedc3",
+      "name": "Rockaway Blvd @ S. Conduit Ave",
+      "lat": 40.6668,
+      "lng": -73.779833,
       "is_online": true
     },
     {
@@ -343,6 +350,13 @@
       "name": "Broadway @ Morris St",
       "lat": 40.70589,
       "lng": -74.0133,
+      "is_online": true
+    },
+    {
+      "id": "6d3a21dd-0434-4d92-a0d1-3ca8b77297db",
+      "name": "5 Ave @ E 58 St",
+      "lat": 40.763753,
+      "lng": -73.973548,
       "is_online": true
     },
     {
@@ -364,20 +378,6 @@
       "name": "12 Ave @ 57 St",
       "lat": 40.7715319506809,
       "lng": -73.9942101957323,
-      "is_online": true
-    },
-    {
-      "id": "6d3a21dd-0434-4d92-a0d1-3ca8b77297db",
-      "name": "5 Ave @ E 58 St",
-      "lat": 40.763753,
-      "lng": -73.973548,
-      "is_online": true
-    },
-    {
-      "id": "0951f345-28ef-447c-af7f-1cb4e0e16aa8",
-      "name": "Bruckner Blvd E / White Plains Rd- Camera 1",
-      "lat": 40.825717,
-      "lng": -73.859182,
       "is_online": true
     },
     {
@@ -409,6 +409,13 @@
       "is_online": true
     },
     {
+      "id": "8cc75cbc-e050-4947-aee8-639f63fe4ca7",
+      "name": "Canal Street @ Chrystie Street",
+      "lat": 40.715821,
+      "lng": -73.994913,
+      "is_online": true
+    },
+    {
       "id": "1817f0b6-148f-4105-a5d6-2a53079aad39",
       "name": "C5-CVE-01-SB_at_Union_Turnpike",
       "lat": 40.732235,
@@ -420,13 +427,6 @@
       "name": "Varick St @ Watt St",
       "lat": 40.72379,
       "lng": -74.006138,
-      "is_online": true
-    },
-    {
-      "id": "8cc75cbc-e050-4947-aee8-639f63fe4ca7",
-      "name": "Canal Street @ Chrystie Street",
-      "lat": 40.715821,
-      "lng": -73.994913,
       "is_online": true
     },
     {
@@ -451,10 +451,10 @@
       "is_online": true
     },
     {
-      "id": "0f657445-4729-4c98-8f3a-9591c1879b92",
-      "name": "Bruckner Blvd E / White Plains Rd- Camera 2",
-      "lat": 40.825717,
-      "lng": -73.859182,
+      "id": "8f692f55-8118-423b-8bcb-1ea49eaf442b",
+      "name": "2 Ave @ 42 St",
+      "lat": 40.7498342023994,
+      "lng": -73.9722170340956,
       "is_online": true
     },
     {
@@ -483,13 +483,6 @@
       "name": "C1-MDE-06-NB_at_Macombs_Dam_Br-Ex5",
       "lat": 40.828221,
       "lng": -73.930969,
-      "is_online": true
-    },
-    {
-      "id": "8f692f55-8118-423b-8bcb-1ea49eaf442b",
-      "name": "2 Ave @ 42 St",
-      "lat": 40.7498342023994,
-      "lng": -73.9722170340956,
       "is_online": true
     },
     {
@@ -528,6 +521,13 @@
       "is_online": true
     },
     {
+      "id": "6847c104-0117-4e3f-b30e-e1a859bc8107",
+      "name": "FDR Dr @ 101 St ",
+      "lat": 40.785502,
+      "lng": -73.94032,
+      "is_online": true
+    },
+    {
       "id": "21fc45fc-30fb-4d6a-ae1b-7d2d2730dfca",
       "name": "Cross Bay Blvd @ 107 Ave",
       "lat": 40.678784,
@@ -542,17 +542,17 @@
       "is_online": true
     },
     {
-      "id": "6847c104-0117-4e3f-b30e-e1a859bc8107",
-      "name": "FDR Dr @ 101 St ",
-      "lat": 40.785502,
-      "lng": -73.94032,
+      "id": "1e60ade7-c760-48cf-acd9-d9d6cbfa9420",
+      "name": "7 Ave @ 32 St",
+      "lat": 40.749508,
+      "lng": -73.991493,
       "is_online": true
     },
     {
-      "id": "1dc7794b-62bb-4cb7-93ee-df87e5ac671d",
-      "name": "Clearview Expy @ 56 Ave",
-      "lat": 40.751323,
-      "lng": -73.775287,
+      "id": "330e2a88-3cea-4ce5-b1a2-ae8440de9b1a",
+      "name": "1 Ave @ 84 St",
+      "lat": 40.7755,
+      "lng": -73.9502,
       "is_online": true
     },
     {
@@ -570,10 +570,10 @@
       "is_online": true
     },
     {
-      "id": "330e2a88-3cea-4ce5-b1a2-ae8440de9b1a",
-      "name": "1 Ave @ 84 St",
-      "lat": 40.7755,
-      "lng": -73.9502,
+      "id": "1dc7794b-62bb-4cb7-93ee-df87e5ac671d",
+      "name": "Clearview Expy @ 56 Ave",
+      "lat": 40.751323,
+      "lng": -73.775287,
       "is_online": true
     },
     {
@@ -605,13 +605,6 @@
       "is_online": true
     },
     {
-      "id": "053afe02-e1b3-4bea-9995-787e72c7fff4",
-      "name": "Atlantic Ave @ Barclays Center",
-      "lat": 40.683572,
-      "lng": -73.976083,
-      "is_online": true
-    },
-    {
       "id": "2d1ed99a-c3d3-4616-a0d6-a9fe16f3e48c",
       "name": "SIE @ Clove Rd",
       "lat": 40.610941,
@@ -640,17 +633,17 @@
       "is_online": true
     },
     {
-      "id": "1e60ade7-c760-48cf-acd9-d9d6cbfa9420",
-      "name": "7 Ave @ 32 St",
-      "lat": 40.749508,
-      "lng": -73.991493,
-      "is_online": true
-    },
-    {
       "id": "9b4553f1-6aa3-46eb-8905-ecbfecb83ce3",
       "name": "Northern Blvd @ Honeywell Bridge",
       "lat": 40.752004,
       "lng": -73.931943,
+      "is_online": true
+    },
+    {
+      "id": "053afe02-e1b3-4bea-9995-787e72c7fff4",
+      "name": "Atlantic Ave @ Barclays Center",
+      "lat": 40.683572,
+      "lng": -73.976083,
       "is_online": true
     },
     {
@@ -689,10 +682,10 @@
       "is_online": true
     },
     {
-      "id": "138a0bcb-15af-46a4-baf0-8724016c73fa",
-      "name": "GCP @ Astoria Blvd @ 49 St",
-      "lat": 40.767003,
-      "lng": -73.901191,
+      "id": "9b923606-16ba-45ad-a105-aabcc98ef1fa",
+      "name": "12 Ave @ 22 St",
+      "lat": 40.748276,
+      "lng": -74.007636,
       "is_online": true
     },
     {
@@ -707,13 +700,6 @@
       "name": "Lexington Ave @ E 110 Street",
       "lat": 40.795015,
       "lng": -73.944542,
-      "is_online": true
-    },
-    {
-      "id": "04ffc69c-92a7-4c02-aa18-2b16e7ba81f2",
-      "name": "FDR Dr @ 36 St",
-      "lat": 40.744441,
-      "lng": -73.971242,
       "is_online": true
     },
     {
@@ -738,6 +724,13 @@
       "is_online": true
     },
     {
+      "id": "04ffc69c-92a7-4c02-aa18-2b16e7ba81f2",
+      "name": "FDR Dr @ 36 St",
+      "lat": 40.744441,
+      "lng": -73.971242,
+      "is_online": true
+    },
+    {
       "id": "f1acca9b-0030-49c5-b589-33ab6ac24657",
       "name": "C1-TNE-01-SB_at_Otis-Ave",
       "lat": 40.835488,
@@ -759,17 +752,17 @@
       "is_online": true
     },
     {
+      "id": "138a0bcb-15af-46a4-baf0-8724016c73fa",
+      "name": "GCP @ Astoria Blvd @ 49 St",
+      "lat": 40.767003,
+      "lng": -73.901191,
+      "is_online": true
+    },
+    {
       "id": "04e09ed5-2d97-4e29-8438-b87748850dbb",
       "name": "Columbus Ave @ 65 St",
       "lat": 40.77297,
       "lng": -73.981993,
-      "is_online": true
-    },
-    {
-      "id": "9b923606-16ba-45ad-a105-aabcc98ef1fa",
-      "name": "12 Ave @ 22 St",
-      "lat": 40.748276,
-      "lng": -74.007636,
       "is_online": true
     },
     {
@@ -836,6 +829,13 @@
       "is_online": true
     },
     {
+      "id": "572b1058-c33a-4de2-8f35-0f3e9e92bc33",
+      "name": "CBX @ Morris Ave & 174th ST",
+      "lat": 40.844785,
+      "lng": -73.909282,
+      "is_online": true
+    },
+    {
       "id": "60fbce69-38fa-42b2-9ae8-41aea66abddf",
       "name": "Sands St @ Brooklyn Bridge Ent",
       "lat": 40.699961,
@@ -878,13 +878,6 @@
       "is_online": true
     },
     {
-      "id": "572b1058-c33a-4de2-8f35-0f3e9e92bc33",
-      "name": "CBX @ Morris Ave & 174th ST",
-      "lat": 40.844785,
-      "lng": -73.909282,
-      "is_online": true
-    },
-    {
       "id": "2ade65cd-0d12-4c31-9a65-da75d9d62d4e",
       "name": "Hicks St NB @ Sackett St",
       "lat": 40.6846,
@@ -910,6 +903,13 @@
       "name": "Rockaway Pkwy @ Flatlands Ave",
       "lat": 40.643693,
       "lng": -73.900847,
+      "is_online": true
+    },
+    {
+      "id": "8c1ea3b6-0db6-4222-ba50-2545f8f82d71",
+      "name": "Hudson St @ Erickson Pl/Beach",
+      "lat": 40.720694,
+      "lng": -74.008455,
       "is_online": true
     },
     {
@@ -969,13 +969,6 @@
       "is_online": true
     },
     {
-      "id": "0ee4eb1e-77ce-47a1-a145-0cb115656aad",
-      "name": "Marmion Av. @ Cross Bronx Expwy",
-      "lat": 40.841586,
-      "lng": -73.888508,
-      "is_online": true
-    },
-    {
       "id": "a0d4d925-37f5-45f4-b25a-a65c6577c008",
       "name": "BB-47 North Rdwy @ West of Bklyn Twr",
       "lat": 40.705446,
@@ -1004,6 +997,13 @@
       "is_online": true
     },
     {
+      "id": "0ee4eb1e-77ce-47a1-a145-0cb115656aad",
+      "name": "Marmion Av. @ Cross Bronx Expwy",
+      "lat": 40.841586,
+      "lng": -73.888508,
+      "is_online": true
+    },
+    {
       "id": "3ad126cc-3f99-4626-a229-b9ba4d3f4b63",
       "name": "St Nicholas Ave @ 181 St",
       "lat": 40.849314,
@@ -1011,10 +1011,10 @@
       "is_online": true
     },
     {
-      "id": "8c1ea3b6-0db6-4222-ba50-2545f8f82d71",
-      "name": "Hudson St @ Erickson Pl/Beach",
-      "lat": 40.720694,
-      "lng": -74.008455,
+      "id": "21ca79e4-eec6-4073-914d-117409a7e677",
+      "name": "Kissena Blvd @ LIE N S/R",
+      "lat": 40.739234,
+      "lng": -73.815061,
       "is_online": true
     },
     {
@@ -1039,13 +1039,6 @@
       "is_online": true
     },
     {
-      "id": "21ca79e4-eec6-4073-914d-117409a7e677",
-      "name": "Kissena Blvd @ LIE N S/R",
-      "lat": 40.739234,
-      "lng": -73.815061,
-      "is_online": false
-    },
-    {
       "id": "17b6c7dd-2aa7-442a-8832-d39051a47d1b",
       "name": "Park Ave @ 34 St",
       "lat": 40.747084,
@@ -1057,20 +1050,6 @@
       "name": "Northern Blvd @ 51 St",
       "lat": 40.752967,
       "lng": -73.910238,
-      "is_online": true
-    },
-    {
-      "id": "0b7a91d5-e33e-42b3-a05a-951be0ab1663",
-      "name": "Staten Island Expy @ Hylan Blvd",
-      "lat": 40.606261,
-      "lng": -74.077786,
-      "is_online": true
-    },
-    {
-      "id": "08ad39a9-300a-47f7-a708-2670843e6add",
-      "name": "2 Ave @ E 116 St",
-      "lat": 40.79688,
-      "lng": -73.937698,
       "is_online": true
     },
     {
@@ -1116,10 +1095,10 @@
       "is_online": true
     },
     {
-      "id": "3809d95f-f99e-4eca-9121-9c7db73f8cbd",
-      "name": "12 Ave @ 34 St",
-      "lat": 40.75697,
-      "lng": -74.004812,
+      "id": "24101bcf-29a7-4417-b77d-1f0368dc212d",
+      "name": "Hudson St @ Laight St",
+      "lat": 40.721932,
+      "lng": -74.008155,
       "is_online": true
     },
     {
@@ -1144,10 +1123,10 @@
       "is_online": true
     },
     {
-      "id": "4b99e17b-d784-4ae3-a8f4-fb20e05895ee",
-      "name": "Beach Channel Dr @B 90 St",
-      "lat": 40.589356,
-      "lng": -73.815578,
+      "id": "0b7a91d5-e33e-42b3-a05a-951be0ab1663",
+      "name": "Staten Island Expy @ Hylan Blvd",
+      "lat": 40.606261,
+      "lng": -74.077786,
       "is_online": true
     },
     {
@@ -1158,10 +1137,10 @@
       "is_online": true
     },
     {
-      "id": "24101bcf-29a7-4417-b77d-1f0368dc212d",
-      "name": "Hudson St @ Laight St",
-      "lat": 40.721932,
-      "lng": -74.008155,
+      "id": "08ad39a9-300a-47f7-a708-2670843e6add",
+      "name": "2 Ave @ E 116 St",
+      "lat": 40.79688,
+      "lng": -73.937698,
       "is_online": true
     },
     {
@@ -1169,6 +1148,20 @@
       "name": "Lexington Ave @ 72 St",
       "lat": 40.770429,
       "lng": -73.962214,
+      "is_online": true
+    },
+    {
+      "id": "4b99e17b-d784-4ae3-a8f4-fb20e05895ee",
+      "name": "Beach Channel Dr @B 90 St",
+      "lat": 40.589356,
+      "lng": -73.815578,
+      "is_online": true
+    },
+    {
+      "id": "3809d95f-f99e-4eca-9121-9c7db73f8cbd",
+      "name": "12 Ave @ 34 St",
+      "lat": 40.75697,
+      "lng": -74.004812,
       "is_online": true
     },
     {
@@ -1228,13 +1221,6 @@
       "is_online": true
     },
     {
-      "id": "5920b7ab-9e05-429f-971a-b235f3ea8dd9",
-      "name": "Amboy Rd @ Nelson Ave",
-      "lat": 40.549932,
-      "lng": -74.150849,
-      "is_online": true
-    },
-    {
       "id": "b1d5d592-9e36-478e-bedc-5fb02d836bc3",
       "name": "Sutton Pl @ 58 St",
       "lat": 40.758044,
@@ -1284,6 +1270,13 @@
       "is_online": true
     },
     {
+      "id": "5920b7ab-9e05-429f-971a-b235f3ea8dd9",
+      "name": "Amboy Rd @ Nelson Ave",
+      "lat": 40.549932,
+      "lng": -74.150849,
+      "is_online": true
+    },
+    {
       "id": "56b99f9c-1f5c-47e2-8c85-d34de045a4ce",
       "name": "Varick St @ Beach St ",
       "lat": 40.720434,
@@ -1312,24 +1305,10 @@
       "is_online": true
     },
     {
-      "id": "18afd744-f7ce-41c2-98d1-93e87929f627",
-      "name": "2 Ave @ E 110 Street",
-      "lat": 40.793068,
-      "lng": -73.94049,
-      "is_online": true
-    },
-    {
-      "id": "57e5f44a-4515-4bc2-877b-e6373fce5a66",
-      "name": "Queens Blvd @ Union TPKE",
-      "lat": 40.714316,
-      "lng": -73.830834,
-      "is_online": true
-    },
-    {
-      "id": "1927b469-e2dc-4943-a70c-e6e52fd4c48c",
-      "name": "Broadway @ 46 St- Quad South",
-      "lat": 40.758692,
-      "lng": -73.985371,
+      "id": "1dddf912-4718-4b2a-94dd-1f793a9ed22c",
+      "name": "6 Ave @ 49 St",
+      "lat": 40.759281077223,
+      "lng": -73.9808977882913,
       "is_online": true
     },
     {
@@ -1340,10 +1319,17 @@
       "is_online": true
     },
     {
-      "id": "1b2c9e6b-8c35-47a2-aa60-fdd688cb61bf",
-      "name": "Woodhaven Blvd @ Union Tpke",
-      "lat": 40.70561,
-      "lng": -73.8582,
+      "id": "1927b469-e2dc-4943-a70c-e6e52fd4c48c",
+      "name": "Broadway @ 46 St- Quad South",
+      "lat": 40.758692,
+      "lng": -73.985371,
+      "is_online": true
+    },
+    {
+      "id": "b5a78bda-3ca9-4ad4-bd03-4cee70baba2d",
+      "name": "5 Ave @ 59 St",
+      "lat": 40.764289,
+      "lng": -73.973023,
       "is_online": true
     },
     {
@@ -1351,6 +1337,13 @@
       "name": "C1-BRE-06_W - WB_at_CBX-Hutch_Int-EX6A",
       "lat": 40.829767,
       "lng": -73.834824,
+      "is_online": true
+    },
+    {
+      "id": "18afd744-f7ce-41c2-98d1-93e87929f627",
+      "name": "2 Ave @ E 110 Street",
+      "lat": 40.793068,
+      "lng": -73.94049,
       "is_online": true
     },
     {
@@ -1375,17 +1368,17 @@
       "is_online": true
     },
     {
-      "id": "1dddf912-4718-4b2a-94dd-1f793a9ed22c",
-      "name": "6 Ave @ 49 St",
-      "lat": 40.759281077223,
-      "lng": -73.9808977882913,
+      "id": "1b2c9e6b-8c35-47a2-aa60-fdd688cb61bf",
+      "name": "Woodhaven Blvd @ Union Tpke",
+      "lat": 40.70561,
+      "lng": -73.8582,
       "is_online": true
     },
     {
-      "id": "b5a78bda-3ca9-4ad4-bd03-4cee70baba2d",
-      "name": "5 Ave @ 59 St",
-      "lat": 40.764289,
-      "lng": -73.973023,
+      "id": "57e5f44a-4515-4bc2-877b-e6373fce5a66",
+      "name": "Queens Blvd @ Union TPKE",
+      "lat": 40.714316,
+      "lng": -73.830834,
       "is_online": true
     },
     {
@@ -1424,6 +1417,13 @@
       "is_online": true
     },
     {
+      "id": "4bd443cf-374f-493b-a99e-5f7ef81bb62c",
+      "name": "3 Ave @ E 88 St",
+      "lat": 40.780144,
+      "lng": -73.953037,
+      "is_online": true
+    },
+    {
       "id": "9fa5b0dd-e955-449e-97e1-9c53ad9c23a8",
       "name": "GCP @ LGA 94 St Exit",
       "lat": 40.771466,
@@ -1438,10 +1438,10 @@
       "is_online": true
     },
     {
-      "id": "2be7f4d2-3a72-45ba-95ad-b526643ef248",
-      "name": "West Street @ Intrepid",
-      "lat": 40.764275,
-      "lng": -73.998569,
+      "id": "2d1a4d63-7755-4a4f-bce2-79a24bd212bc",
+      "name": "Victory Blvd @ Christopher/Lamberts La - quad - ptz -131.3",
+      "lat": 40.60841,
+      "lng": -74.15539,
       "is_online": true
     },
     {
@@ -1452,10 +1452,10 @@
       "is_online": true
     },
     {
-      "id": "9c6dae83-0258-489e-a9cd-83396cf8dad7",
-      "name": "Lexington Ave @ E 128 Street",
-      "lat": 40.806312,
-      "lng": -73.935957,
+      "id": "23994d9e-7e59-4808-8d47-405f779d19cf",
+      "name": "1 Ave @ 14 St",
+      "lat": 40.731361,
+      "lng": -73.982486,
       "is_online": true
     },
     {
@@ -1463,6 +1463,13 @@
       "name": "3rd Av. @ E 156 St.",
       "lat": 40.820143,
       "lng": -73.913075,
+      "is_online": true
+    },
+    {
+      "id": "2be7f4d2-3a72-45ba-95ad-b526643ef248",
+      "name": "West Street @ Intrepid",
+      "lat": 40.764275,
+      "lng": -73.998569,
       "is_online": true
     },
     {
@@ -1477,13 +1484,6 @@
       "name": "C2-GE-06-WB_at_63rd_St",
       "lat": 40.64076393,
       "lng": -74.02182574,
-      "is_online": true
-    },
-    {
-      "id": "2b4ed602-312d-4f31-a531-153ac33b4d87",
-      "name": "Gowanus Expy @ 49 St",
-      "lat": 40.648255,
-      "lng": -74.013992,
       "is_online": true
     },
     {
@@ -1515,10 +1515,10 @@
       "is_online": true
     },
     {
-      "id": "2d1a4d63-7755-4a4f-bce2-79a24bd212bc",
-      "name": "Victory Blvd @ Christopher/Lamberts La - quad - ptz -131.3",
-      "lat": 40.60841,
-      "lng": -74.15539,
+      "id": "9c6dae83-0258-489e-a9cd-83396cf8dad7",
+      "name": "Lexington Ave @ E 128 Street",
+      "lat": 40.806312,
+      "lng": -73.935957,
       "is_online": true
     },
     {
@@ -1529,10 +1529,10 @@
       "is_online": true
     },
     {
-      "id": "23994d9e-7e59-4808-8d47-405f779d19cf",
-      "name": "1 Ave @ 14 St",
-      "lat": 40.731361,
-      "lng": -73.982486,
+      "id": "2b4ed602-312d-4f31-a531-153ac33b4d87",
+      "name": "Gowanus Expy @ 49 St",
+      "lat": 40.648255,
+      "lng": -74.013992,
       "is_online": true
     },
     {
@@ -1543,38 +1543,17 @@
       "is_online": true
     },
     {
-      "id": "a01a8c98-d314-4eb4-b97c-4a4f80d71c4b",
-      "name": "Seagirt Blvd @ B 32 St",
-      "lat": 40.5958,
-      "lng": -73.764771,
-      "is_online": true
-    },
-    {
-      "id": "5674d0ea-703a-43c3-bea7-2b372d1eb00b",
-      "name": "2 Ave @ 72 St",
-      "lat": 40.768801,
-      "lng": -73.958427,
-      "is_online": true
-    },
-    {
-      "id": "10a4be9a-8a1e-4b0c-84c3-b51c887b5e27",
-      "name": "Northern Blvd @ 48 St",
-      "lat": 40.753647,
-      "lng": -73.914468,
-      "is_online": true
-    },
-    {
-      "id": "97ace0b4-fcd2-4c3a-8c05-dbf73639ead3",
-      "name": "Crescent st @ 39 Ave",
-      "lat": 40.7547,
-      "lng": -73.93678,
-      "is_online": true
-    },
-    {
       "id": "482e6d35-2a67-4bbf-b36f-fdf7e031d607",
       "name": "5 AVE @ 50 St",
       "lat": 40.75856,
       "lng": -73.9772,
+      "is_online": true
+    },
+    {
+      "id": "98c2de4e-fa0c-41d0-b1ea-6d1df833d792",
+      "name": "Allan St (1 Ave) @ Houston St (B)",
+      "lat": 40.72289,
+      "lng": -73.988622,
       "is_online": true
     },
     {
@@ -1585,10 +1564,38 @@
       "is_online": true
     },
     {
-      "id": "98c2de4e-fa0c-41d0-b1ea-6d1df833d792",
-      "name": "Allan St (1 Ave) @ Houston St (B)",
-      "lat": 40.72289,
-      "lng": -73.988622,
+      "id": "a01a8c98-d314-4eb4-b97c-4a4f80d71c4b",
+      "name": "Seagirt Blvd @ B 32 St",
+      "lat": 40.5958,
+      "lng": -73.764771,
+      "is_online": true
+    },
+    {
+      "id": "42e78c2b-3c70-47dc-8685-f1b5eca3deb5",
+      "name": "C2-BQE-30B_W_at_Stewart Ave",
+      "lat": 40.725102,
+      "lng": -73.933022,
+      "is_online": true
+    },
+    {
+      "id": "10a4be9a-8a1e-4b0c-84c3-b51c887b5e27",
+      "name": "Northern Blvd @ 48 St",
+      "lat": 40.753647,
+      "lng": -73.914468,
+      "is_online": true
+    },
+    {
+      "id": "5674d0ea-703a-43c3-bea7-2b372d1eb00b",
+      "name": "2 Ave @ 72 St",
+      "lat": 40.768801,
+      "lng": -73.958427,
+      "is_online": true
+    },
+    {
+      "id": "a40475d9-6266-4f92-b695-bb6addd39892",
+      "name": "Flatbush Ave @ Ave U",
+      "lat": 40.609864,
+      "lng": -73.922379,
       "is_online": true
     },
     {
@@ -1606,10 +1613,10 @@
       "is_online": true
     },
     {
-      "id": "42e78c2b-3c70-47dc-8685-f1b5eca3deb5",
-      "name": "C2-BQE-30B_W_at_Stewart Ave",
-      "lat": 40.725102,
-      "lng": -73.933022,
+      "id": "97ace0b4-fcd2-4c3a-8c05-dbf73639ead3",
+      "name": "Crescent st @ 39 Ave",
+      "lat": 40.7547,
+      "lng": -73.93678,
       "is_online": true
     },
     {
@@ -1634,10 +1641,10 @@
       "is_online": true
     },
     {
-      "id": "a40475d9-6266-4f92-b695-bb6addd39892",
-      "name": "Flatbush Ave @ Ave U",
-      "lat": 40.609864,
-      "lng": -73.922379,
+      "id": "38c07664-0329-471e-997f-6a9015a5bcef",
+      "name": "1 Ave @ 124 St",
+      "lat": 40.801009,
+      "lng": -73.931756,
       "is_online": true
     },
     {
@@ -1655,10 +1662,10 @@
       "is_online": true
     },
     {
-      "id": "c1b36d36-ce3d-43e3-af83-0cb29bd67e10",
-      "name": "Boerum Pl @ Fulton St & Joralemon St",
-      "lat": 40.692174,
-      "lng": -73.98913,
+      "id": "a6bd09c7-9195-4e0b-ac0f-78114a7d63a1",
+      "name": "Park Ave @ E 125 St",
+      "lat": 40.805313,
+      "lng": -73.93924,
       "is_online": true
     },
     {
@@ -1704,10 +1711,10 @@
       "is_online": true
     },
     {
-      "id": "3c1e0011-7dbc-4bc9-af2d-e9347754bf91",
-      "name": "Myrtle Ave @ 79 Lane - 73.74",
-      "lat": 40.7029,
-      "lng": -73.8691,
+      "id": "2b06cd6d-e698-4c1a-b306-6827fb19ced7",
+      "name": "BQE @ BELT PKWY Ramp & 60 St",
+      "lat": 40.641938,
+      "lng": -74.020277,
       "is_online": true
     },
     {
@@ -1732,17 +1739,17 @@
       "is_online": true
     },
     {
-      "id": "a6bd09c7-9195-4e0b-ac0f-78114a7d63a1",
-      "name": "Park Ave @ E 125 St",
-      "lat": 40.805313,
-      "lng": -73.93924,
+      "id": "c1b36d36-ce3d-43e3-af83-0cb29bd67e10",
+      "name": "Boerum Pl @ Fulton St & Joralemon St",
+      "lat": 40.692174,
+      "lng": -73.98913,
       "is_online": true
     },
     {
-      "id": "2b06cd6d-e698-4c1a-b306-6827fb19ced7",
-      "name": "BQE @ BELT PKWY Ramp & 60 St",
-      "lat": 40.641938,
-      "lng": -74.020277,
+      "id": "3c1e0011-7dbc-4bc9-af2d-e9347754bf91",
+      "name": "Myrtle Ave @ 79 Lane - 73.74",
+      "lat": 40.7029,
+      "lng": -73.8691,
       "is_online": true
     },
     {
@@ -1767,10 +1774,10 @@
       "is_online": true
     },
     {
-      "id": "2e0d5197-6073-411f-9d1a-326b30841679",
-      "name": "Flushing Ave @ Williamsburg W St",
-      "lat": 40.698104,
-      "lng": -73.962851,
+      "id": "6316453d-6161-4b98-a8e7-0e36c69d267c",
+      "name": "2 Ave @ 74 St",
+      "lat": 40.770142,
+      "lng": -73.957381,
       "is_online": true
     },
     {
@@ -1844,10 +1851,10 @@
       "is_online": true
     },
     {
-      "id": "6316453d-6161-4b98-a8e7-0e36c69d267c",
-      "name": "2 Ave @ 74 St",
-      "lat": 40.770142,
-      "lng": -73.957381,
+      "id": "52f3d48e-3bb4-4c83-bec2-1fb664d56501",
+      "name": "Qns Blvd @ QnCnt Mall",
+      "lat": 40.733568,
+      "lng": -73.869324,
       "is_online": true
     },
     {
@@ -1858,10 +1865,10 @@
       "is_online": true
     },
     {
-      "id": "52f3d48e-3bb4-4c83-bec2-1fb664d56501",
-      "name": "Qns Blvd @ QnCnt Mall",
-      "lat": 40.733568,
-      "lng": -73.869324,
+      "id": "2e0d5197-6073-411f-9d1a-326b30841679",
+      "name": "Flushing Ave @ Williamsburg W St",
+      "lat": 40.698104,
+      "lng": -73.962851,
       "is_online": true
     },
     {
@@ -1900,13 +1907,6 @@
       "is_online": true
     },
     {
-      "id": "9f118098-cee3-4964-8630-b932c94f70a3",
-      "name": "Under Cliff Ave @ Boscobe Pl",
-      "lat": 40.844403,
-      "lng": -73.925012,
-      "is_online": true
-    },
-    {
       "id": "353368c2-7307-4923-a86b-5d7e6e0d0e6a",
       "name": "C3-SIE-04-WB_at_Lambert_St_Ex6",
       "lat": 40.618041,
@@ -1939,6 +1939,13 @@
       "name": "Gowanus Expy @ Gatling Pl @ 92 St - 4.34",
       "lat": 40.61637,
       "lng": -74.026182,
+      "is_online": true
+    },
+    {
+      "id": "9f118098-cee3-4964-8630-b932c94f70a3",
+      "name": "Under Cliff Ave @ Boscobe Pl",
+      "lat": 40.844403,
+      "lng": -73.925012,
       "is_online": true
     },
     {
@@ -2033,20 +2040,6 @@
       "is_online": true
     },
     {
-      "id": "27cc1c4b-fb4a-41b3-845c-8fd9e2fa0a2c",
-      "name": "Woodhaven Blvd @ Park ln",
-      "lat": 40.69755,
-      "lng": -73.852925,
-      "is_online": true
-    },
-    {
-      "id": "5ed9017b-c053-4c5e-b858-752516683ada",
-      "name": "Dyer Ave @ W 36 St",
-      "lat": 40.75516,
-      "lng": -73.996557,
-      "is_online": true
-    },
-    {
       "id": "69278f3b-9d11-4256-8ef7-70c02a01bfc2",
       "name": "Pennsylvania Ave @ Flatlands Ave",
       "lat": 40.652728,
@@ -2058,6 +2051,13 @@
       "name": "McGuinness Blvd @ Bayard St",
       "lat": 40.720839,
       "lng": -73.944951,
+      "is_online": true
+    },
+    {
+      "id": "5ed9017b-c053-4c5e-b858-752516683ada",
+      "name": "Dyer Ave @ W 36 St",
+      "lat": 40.75516,
+      "lng": -73.996557,
       "is_online": true
     },
     {
@@ -2079,6 +2079,13 @@
       "name": "7 Ave @ 18 St",
       "lat": 40.660584,
       "lng": -73.987209,
+      "is_online": true
+    },
+    {
+      "id": "6a5f91d8-042f-4678-a722-2c3c560dedf2",
+      "name": "Wythe Ave @ North 12 St",
+      "lat": 40.72231,
+      "lng": -73.957447,
       "is_online": true
     },
     {
@@ -2124,10 +2131,10 @@
       "is_online": true
     },
     {
-      "id": "6a5f91d8-042f-4678-a722-2c3c560dedf2",
-      "name": "Wythe Ave @ North 12 St",
-      "lat": 40.72231,
-      "lng": -73.957447,
+      "id": "27cc1c4b-fb4a-41b3-845c-8fd9e2fa0a2c",
+      "name": "Woodhaven Blvd @ Park ln",
+      "lat": 40.69755,
+      "lng": -73.852925,
       "is_online": true
     },
     {
@@ -2145,17 +2152,10 @@
       "is_online": true
     },
     {
-      "id": "cda76289-afd2-498e-a0e9-420a1854c38a",
-      "name": "Flatbush Ave @ Fulton St",
-      "lat": 40.6880253424274,
-      "lng": -73.9803886413574,
-      "is_online": true
-    },
-    {
-      "id": "4f3f56e3-f68e-4b60-a4ba-153ecb9094f7",
-      "name": "6 AVE @ 50 St",
-      "lat": 40.75994,
-      "lng": -73.9805,
+      "id": "ccd1abb9-0683-4d93-a62f-b2b121612d28",
+      "name": "9 Ave @ 42 St",
+      "lat": 40.7584430039686,
+      "lng": -73.9926394975013,
       "is_online": true
     },
     {
@@ -2184,6 +2184,13 @@
       "name": "Long Island Expy @ Douglaston Pkwy",
       "lat": 40.75692,
       "lng": -73.73928,
+      "is_online": true
+    },
+    {
+      "id": "4f3f56e3-f68e-4b60-a4ba-153ecb9094f7",
+      "name": "6 AVE @ 50 St",
+      "lat": 40.75994,
+      "lng": -73.9805,
       "is_online": true
     },
     {
@@ -2229,6 +2236,13 @@
       "is_online": true
     },
     {
+      "id": "ddc62c2f-dab2-48e0-918e-742e62e78ec1",
+      "name": "Fort Hamilton Pkwy @ 60 St",
+      "lat": 40.6332,
+      "lng": -74.0057,
+      "is_online": true
+    },
+    {
       "id": "08e77bd0-c673-4303-b772-243fdee28d6c",
       "name": "BB-28A Manhattan Tower North",
       "lat": 40.707365,
@@ -2250,17 +2264,10 @@
       "is_online": true
     },
     {
-      "id": "ddc62c2f-dab2-48e0-918e-742e62e78ec1",
-      "name": "Fort Hamilton Pkwy @ 60 St",
-      "lat": 40.6332,
-      "lng": -74.0057,
-      "is_online": true
-    },
-    {
-      "id": "ccd1abb9-0683-4d93-a62f-b2b121612d28",
-      "name": "9 Ave @ 42 St",
-      "lat": 40.7584430039686,
-      "lng": -73.9926394975013,
+      "id": "cda76289-afd2-498e-a0e9-420a1854c38a",
+      "name": "Flatbush Ave @ Fulton St",
+      "lat": 40.6880253424274,
+      "lng": -73.9803886413574,
       "is_online": true
     },
     {
@@ -2313,6 +2320,13 @@
       "is_online": true
     },
     {
+      "id": "9565e94d-66f2-4965-9c13-82d5500d6cfd",
+      "name": "Broadway @ 42 St",
+      "lat": 40.7558094297322,
+      "lng": -73.9864124090652,
+      "is_online": true
+    },
+    {
       "id": "0b0cbcfb-7c14-4b94-8bac-be494472c396",
       "name": "Amsterdam @ 86 St",
       "lat": 40.787693,
@@ -2352,13 +2366,6 @@
       "name": "Jamaica Ave @ Sutphin Blvd",
       "lat": 40.701756,
       "lng": -73.80795,
-      "is_online": true
-    },
-    {
-      "id": "9565e94d-66f2-4965-9c13-82d5500d6cfd",
-      "name": "Broadway @ 42 St",
-      "lat": 40.7558094297322,
-      "lng": -73.9864124090652,
       "is_online": true
     },
     {
@@ -2446,17 +2453,17 @@
       "is_online": true
     },
     {
-      "id": "4ec4d8da-6dcb-444d-b33a-096a7d07bb51",
-      "name": "Metropolitan Ave @ Fresh Pond Rd",
-      "lat": 40.71261,
-      "lng": -73.9004,
-      "is_online": true
-    },
-    {
       "id": "041f8f94-fcf8-4860-9a5d-c81fb5c97501",
       "name": "Major Deegan Expwy @ 230 St",
       "lat": 40.8765141,
       "lng": -73.9047832,
+      "is_online": true
+    },
+    {
+      "id": "4ec4d8da-6dcb-444d-b33a-096a7d07bb51",
+      "name": "Metropolitan Ave @ Fresh Pond Rd",
+      "lat": 40.71261,
+      "lng": -73.9004,
       "is_online": true
     },
     {
@@ -2740,13 +2747,6 @@
       "is_online": true
     },
     {
-      "id": "7d06c900-a5e5-49ca-96b9-93a0662a2069",
-      "name": "Belt Pkwy @ Verrazano Bridge",
-      "lat": 40.606337,
-      "lng": -74.031758,
-      "is_online": true
-    },
-    {
       "id": "48a0813b-60b4-4dd2-953f-a40731ae1fba",
       "name": "Jackie Robinson Pkwy @ Jamaica Ave",
       "lat": 40.678191,
@@ -2768,13 +2768,6 @@
       "is_online": true
     },
     {
-      "id": "23605598-4eb1-46c2-8b80-8a8c124f020a",
-      "name": "Main St @ Roosevelt Ave",
-      "lat": 40.759565,
-      "lng": -73.830121,
-      "is_online": true
-    },
-    {
       "id": "22df28bd-413a-4847-9bb7-35a36c914264",
       "name": "1st camera North Bound BPU -148.51",
       "lat": 40.701349,
@@ -2786,6 +2779,13 @@
       "name": "Jamaica Ave @ 168 St",
       "lat": 40.706371,
       "lng": -73.792539,
+      "is_online": true
+    },
+    {
+      "id": "7d06c900-a5e5-49ca-96b9-93a0662a2069",
+      "name": "Belt Pkwy @ Verrazano Bridge",
+      "lat": 40.606337,
+      "lng": -74.031758,
       "is_online": true
     },
     {
@@ -2803,17 +2803,24 @@
       "is_online": true
     },
     {
-      "id": "3a3d7bc0-7f35-46ba-9cca-75fe83aac34d",
-      "name": "5 Ave @ 34 St",
-      "lat": 40.7484435553342,
-      "lng": -73.9845677012874,
+      "id": "36ff050c-ba9c-4920-beaf-ea3b02f2cde5",
+      "name": "Bronx River Pkwy @ East Gun Hill RD (NB)",
+      "lat": 40.878251,
+      "lng": -73.869826,
       "is_online": true
     },
     {
-      "id": "19a2c89d-ea4d-437a-ae0c-2902ade217d6",
-      "name": "Central Park West @ 96 St",
-      "lat": 40.791667,
-      "lng": -73.964697,
+      "id": "523499eb-29b7-4ab9-a2a7-4b7f7836f311",
+      "name": "Rockaway Blvd @ Division St",
+      "lat": 40.637021,
+      "lng": -73.740434,
+      "is_online": true
+    },
+    {
+      "id": "5cc1f365-af4a-48be-8819-8f12e18725a3",
+      "name": "4 Ave @ 38 st - 179.90",
+      "lat": 40.653191,
+      "lng": -74.005389,
       "is_online": true
     },
     {
@@ -2838,13 +2845,6 @@
       "is_online": true
     },
     {
-      "id": "5cc1f365-af4a-48be-8819-8f12e18725a3",
-      "name": "4 Ave @ 38 st - 179.90",
-      "lat": 40.653191,
-      "lng": -74.005389,
-      "is_online": true
-    },
-    {
       "id": "f2b94b32-fc41-42b6-935d-8330374ca05a",
       "name": "1 Ave @ 110 St",
       "lat": 40.792177,
@@ -2856,13 +2856,6 @@
       "name": "Grand Central Pkwy @ Parson Blvd - 102.50",
       "lat": 40.71592,
       "lng": -73.807822,
-      "is_online": true
-    },
-    {
-      "id": "36ff050c-ba9c-4920-beaf-ea3b02f2cde5",
-      "name": "Bronx River Pkwy @ East Gun Hill RD (NB)",
-      "lat": 40.878251,
-      "lng": -73.869826,
       "is_online": true
     },
     {
@@ -2880,17 +2873,24 @@
       "is_online": true
     },
     {
+      "id": "19a2c89d-ea4d-437a-ae0c-2902ade217d6",
+      "name": "Central Park West @ 96 St",
+      "lat": 40.791667,
+      "lng": -73.964697,
+      "is_online": true
+    },
+    {
+      "id": "3a3d7bc0-7f35-46ba-9cca-75fe83aac34d",
+      "name": "5 Ave @ 34 St",
+      "lat": 40.7484435553342,
+      "lng": -73.9845677012874,
+      "is_online": true
+    },
+    {
       "id": "089d8066-4e5e-4549-9496-a5f4ffb56ef5",
       "name": "7 Ave @ 9 St",
       "lat": 40.666941,
       "lng": -73.981419,
-      "is_online": true
-    },
-    {
-      "id": "523499eb-29b7-4ab9-a2a7-4b7f7836f311",
-      "name": "Rockaway Blvd @ Division St",
-      "lat": 40.637021,
-      "lng": -73.740434,
       "is_online": true
     },
     {
@@ -2950,6 +2950,13 @@
       "is_online": true
     },
     {
+      "id": "7740c40a-5250-4692-9a1a-c4326dc7d508",
+      "name": "Astoria Blvd @ 82 St",
+      "lat": 40.765038,
+      "lng": -73.887086,
+      "is_online": true
+    },
+    {
       "id": "96be7098-dda4-42da-bfe2-55bc5c6b94fb",
       "name": "Baxter St @ Canal Street",
       "lat": 40.7175537302479,
@@ -2961,13 +2968,6 @@
       "name": "Ft Washington @ 178 St",
       "lat": 40.848657,
       "lng": -73.939207,
-      "is_online": true
-    },
-    {
-      "id": "7740c40a-5250-4692-9a1a-c4326dc7d508",
-      "name": "Astoria Blvd @ 82 St",
-      "lat": 40.765038,
-      "lng": -73.887086,
       "is_online": true
     },
     {
@@ -2985,24 +2985,10 @@
       "is_online": true
     },
     {
-      "id": "1d5b7624-9334-4348-8119-4d0221988d24",
-      "name": "Boston Rd @ Claremont Pkwy @ Wilkins Ave",
-      "lat": 40.834938,
-      "lng": -73.894132,
-      "is_online": true
-    },
-    {
       "id": "f3c6fe0c-75c8-4ce9-ad9a-5b7eb8e9087e",
       "name": "1 Ave @ 86 St",
       "lat": 40.776869,
       "lng": -73.94937,
-      "is_online": true
-    },
-    {
-      "id": "ec44d35d-829f-4bcf-a38f-3bf45a6d31b4",
-      "name": "West shore Expy @ Park & Ride",
-      "lat": 40.526252,
-      "lng": -74.223358,
       "is_online": true
     },
     {
@@ -3020,10 +3006,17 @@
       "is_online": true
     },
     {
-      "id": "15c0758b-5c9a-4841-8514-c04bc7320c70",
-      "name": "NB Cross Brx Expy-Webster Av Exit ramp @ E 174 St & Cater Av",
-      "lat": 40.844531,
-      "lng": -73.903627,
+      "id": "7cfc551d-403d-46a8-aa74-89f472b7136b",
+      "name": "Broadway @ Battery pl",
+      "lat": 40.70461,
+      "lng": -74.0142,
+      "is_online": true
+    },
+    {
+      "id": "ec44d35d-829f-4bcf-a38f-3bf45a6d31b4",
+      "name": "West shore Expy @ Park & Ride",
+      "lat": 40.526252,
+      "lng": -74.223358,
       "is_online": true
     },
     {
@@ -3034,10 +3027,10 @@
       "is_online": true
     },
     {
-      "id": "7cfc551d-403d-46a8-aa74-89f472b7136b",
-      "name": "Broadway @ Battery pl",
-      "lat": 40.70461,
-      "lng": -74.0142,
+      "id": "15c0758b-5c9a-4841-8514-c04bc7320c70",
+      "name": "NB Cross Brx Expy-Webster Av Exit ramp @ E 174 St & Cater Av",
+      "lat": 40.844531,
+      "lng": -73.903627,
       "is_online": true
     },
     {
@@ -3052,6 +3045,13 @@
       "name": "Broadway @ Vesey St",
       "lat": 40.711408,
       "lng": -74.008688,
+      "is_online": true
+    },
+    {
+      "id": "1d5b7624-9334-4348-8119-4d0221988d24",
+      "name": "Boston Rd @ Claremont Pkwy @ Wilkins Ave",
+      "lat": 40.834938,
+      "lng": -73.894132,
       "is_online": true
     },
     {
@@ -3097,6 +3097,13 @@
       "is_online": true
     },
     {
+      "id": "a2a2f56a-7e69-4423-a014-e9503c8f97a4",
+      "name": "Rockaway Blvd @ Farmers Blvd",
+      "lat": 40.659656,
+      "lng": -73.773968,
+      "is_online": true
+    },
+    {
       "id": "f7c4d5d5-f4d4-4590-9459-6491507ae9f9",
       "name": "1 Ave @ 59 St",
       "lat": 40.759615,
@@ -3108,6 +3115,13 @@
       "name": "8 Ave @ 9 St",
       "lat": 40.665895,
       "lng": -73.979249,
+      "is_online": true
+    },
+    {
+      "id": "a7611e0c-1028-4975-b94b-14e75ec0b217",
+      "name": "Grand Central Pkwy @ Springfield Blvd - 0.98",
+      "lat": 40.732333,
+      "lng": -73.746767,
       "is_online": true
     },
     {
@@ -3132,13 +3146,6 @@
       "is_online": true
     },
     {
-      "id": "db5f8b82-99b1-45f3-a520-7d1f91d0a49a",
-      "name": "1 Ave @ E 14 St",
-      "lat": 40.731331,
-      "lng": -73.982561,
-      "is_online": true
-    },
-    {
       "id": "9fda4742-9a18-4a32-b090-8825b201f0d5",
       "name": "FDR Drive @ 124 St",
       "lat": 40.799477,
@@ -3150,6 +3157,13 @@
       "name": "C5-BQE-39-WB_at_Broadway-Ex40",
       "lat": 40.749296,
       "lng": -73.896779,
+      "is_online": true
+    },
+    {
+      "id": "db5f8b82-99b1-45f3-a520-7d1f91d0a49a",
+      "name": "1 Ave @ E 14 St",
+      "lat": 40.731331,
+      "lng": -73.982561,
       "is_online": true
     },
     {
@@ -3174,20 +3188,6 @@
       "is_online": true
     },
     {
-      "id": "a23d8461-9d7c-4e11-a392-777ef35b48ba",
-      "name": "Northern Blvd @ Little Neck Pkwy",
-      "lat": 40.770649,
-      "lng": -73.735503,
-      "is_online": true
-    },
-    {
-      "id": "a2a2f56a-7e69-4423-a014-e9503c8f97a4",
-      "name": "Rockaway Blvd @ Farmers Blvd",
-      "lat": 40.659656,
-      "lng": -73.773968,
-      "is_online": true
-    },
-    {
       "id": "beda95e2-f7d1-43a3-9a8b-7ab89e03f296",
       "name": "FDR Dr @ Catherine Street",
       "lat": 40.708979,
@@ -3195,10 +3195,10 @@
       "is_online": true
     },
     {
-      "id": "a7611e0c-1028-4975-b94b-14e75ec0b217",
-      "name": "Grand Central Pkwy @ Springfield Blvd - 0.98",
-      "lat": 40.732333,
-      "lng": -73.746767,
+      "id": "a23d8461-9d7c-4e11-a392-777ef35b48ba",
+      "name": "Northern Blvd @ Little Neck Pkwy",
+      "lat": 40.770649,
+      "lng": -73.735503,
       "is_online": true
     },
     {
@@ -3206,13 +3206,6 @@
       "name": "QBB LL CM @ York Ave",
       "lat": 40.759021,
       "lng": -73.959431,
-      "is_online": true
-    },
-    {
-      "id": "aacbd8a1-56b6-4757-b0b0-1bea396469c6",
-      "name": "11 Ave @ 34 ST",
-      "lat": 40.755787,
-      "lng": -74.00198,
       "is_online": true
     },
     {
@@ -3227,6 +3220,13 @@
       "name": "Broadway @ 125 St",
       "lat": 40.81575,
       "lng": -73.9585,
+      "is_online": true
+    },
+    {
+      "id": "b6cd1640-fdc3-4525-bbb4-f148699876df",
+      "name": "Major Deegan Expy @Van Cortland Pk S",
+      "lat": 40.885972,
+      "lng": -73.896784,
       "is_online": true
     },
     {
@@ -3258,10 +3258,10 @@
       "is_online": true
     },
     {
-      "id": "b6cd1640-fdc3-4525-bbb4-f148699876df",
-      "name": "Major Deegan Expy @Van Cortland Pk S",
-      "lat": 40.885972,
-      "lng": -73.896784,
+      "id": "b0670166-0aa0-4f93-a6f6-8bf07a9ea663",
+      "name": "Morningstar Rd @ Richmond Terr.",
+      "lat": 40.637939,
+      "lng": -74.144797,
       "is_online": true
     },
     {
@@ -3286,6 +3286,13 @@
       "is_online": true
     },
     {
+      "id": "aacbd8a1-56b6-4757-b0b0-1bea396469c6",
+      "name": "11 Ave @ 34 ST",
+      "lat": 40.755787,
+      "lng": -74.00198,
+      "is_online": true
+    },
+    {
       "id": "ae88c4d8-5638-4f90-bbdb-e15999936d31",
       "name": "Astoria Blvd @ 94 St",
       "lat": 40.762982,
@@ -3297,13 +3304,6 @@
       "name": "C2-BQE-11-WB_at_Furmn_St_UP-Ex28A",
       "lat": 40.699951,
       "lng": -73.996223,
-      "is_online": true
-    },
-    {
-      "id": "b0670166-0aa0-4f93-a6f6-8bf07a9ea663",
-      "name": "Morningstar Rd @ Richmond Terr.",
-      "lat": 40.637939,
-      "lng": -74.144797,
       "is_online": true
     },
     {
@@ -3342,17 +3342,10 @@
       "is_online": true
     },
     {
-      "id": "63930c04-926c-4730-821e-95b486513843",
-      "name": "RT. 9A @ N. Moore St",
-      "lat": 40.720319,
-      "lng": -74.012171,
-      "is_online": true
-    },
-    {
-      "id": "b0cbb042-de0a-449f-b5d1-49f68a9bf2ae",
-      "name": "7 Ave @ 36 St",
-      "lat": 40.752128,
-      "lng": -73.989657,
+      "id": "45cb119b-0e4a-442e-9410-b810ab8c255d",
+      "name": "7 Ave @ 43 St",
+      "lat": 40.756691,
+      "lng": -73.986476,
       "is_online": true
     },
     {
@@ -3363,13 +3356,6 @@
       "is_online": true
     },
     {
-      "id": "45cb119b-0e4a-442e-9410-b810ab8c255d",
-      "name": "7 Ave @ 43 St",
-      "lat": 40.756691,
-      "lng": -73.986476,
-      "is_online": false
-    },
-    {
       "id": "b6558fc0-d62b-4b25-b7aa-6b592bde2c44",
       "name": "Flatbush Ave @ Marine Park",
       "lat": 40.601134,
@@ -3377,10 +3363,10 @@
       "is_online": true
     },
     {
-      "id": "a6b2c1c8-1124-4dec-aa22-c8d87f6835ec",
-      "name": "West Shore Expy @ South Ave ",
-      "lat": 40.60214,
-      "lng": -74.18784,
+      "id": "b43f6602-fb0f-4eb4-a019-ac7101aab067",
+      "name": "Tillary St @ Gold St",
+      "lat": 40.6962,
+      "lng": -73.9829,
       "is_online": true
     },
     {
@@ -3391,10 +3377,24 @@
       "is_online": true
     },
     {
-      "id": "ba3d9734-3871-4d49-b46b-88d88dd96e71",
-      "name": "AVE C @ 23 St",
-      "lat": 40.73545,
-      "lng": -73.9751,
+      "id": "63930c04-926c-4730-821e-95b486513843",
+      "name": "RT. 9A @ N. Moore St",
+      "lat": 40.720319,
+      "lng": -74.012171,
+      "is_online": true
+    },
+    {
+      "id": "f9cb9d4c-10ad-42e4-8997-dbc9e12bd55a",
+      "name": "E 14 St @ Irving Pl/Lexington Av",
+      "lat": 40.733978,
+      "lng": -73.9888,
+      "is_online": true
+    },
+    {
+      "id": "a6b2c1c8-1124-4dec-aa22-c8d87f6835ec",
+      "name": "West Shore Expy @ South Ave ",
+      "lat": 40.60214,
+      "lng": -74.18784,
       "is_online": true
     },
     {
@@ -3412,17 +3412,17 @@
       "is_online": true
     },
     {
-      "id": "f9cb9d4c-10ad-42e4-8997-dbc9e12bd55a",
-      "name": "E 14 St @ Irving Pl/Lexington Av",
-      "lat": 40.733978,
-      "lng": -73.9888,
+      "id": "b0cbb042-de0a-449f-b5d1-49f68a9bf2ae",
+      "name": "7 Ave @ 36 St",
+      "lat": 40.752128,
+      "lng": -73.989657,
       "is_online": true
     },
     {
-      "id": "b43f6602-fb0f-4eb4-a019-ac7101aab067",
-      "name": "Tillary St @ Gold St",
-      "lat": 40.6962,
-      "lng": -73.9829,
+      "id": "ba3d9734-3871-4d49-b46b-88d88dd96e71",
+      "name": "AVE C @ 23 St",
+      "lat": 40.73545,
+      "lng": -73.9751,
       "is_online": true
     },
     {
@@ -3489,6 +3489,13 @@
       "is_online": true
     },
     {
+      "id": "1b874f5c-e1c6-481d-bb85-8d7d92c1793b",
+      "name": "Rogers Ave @ Montgomery St",
+      "lat": 40.6656,
+      "lng": -73.9536,
+      "is_online": true
+    },
+    {
       "id": "f8e7c70d-bdcb-4394-b55c-d9bcef891fba",
       "name": "11 Ave @ 42 St",
       "lat": 40.7607911152618,
@@ -3517,13 +3524,6 @@
       "is_online": true
     },
     {
-      "id": "a10cbaf4-ea20-4a01-93a3-b338cd92370b",
-      "name": "Richmond Ave @ Wainwright Ave - quad - ptz - 0.146",
-      "lat": 40.56032,
-      "lng": -74.16981,
-      "is_online": true
-    },
-    {
       "id": "4850e464-1111-4b5d-a72d-f54a0e12a789",
       "name": "8 Ave @ 49 St",
       "lat": 40.761676,
@@ -3545,10 +3545,10 @@
       "is_online": true
     },
     {
-      "id": "1b874f5c-e1c6-481d-bb85-8d7d92c1793b",
-      "name": "Rogers Ave @ Montgomery St",
-      "lat": 40.6656,
-      "lng": -73.9536,
+      "id": "a10cbaf4-ea20-4a01-93a3-b338cd92370b",
+      "name": "Richmond Ave @ Wainwright Ave - quad - ptz - 0.146",
+      "lat": 40.56032,
+      "lng": -74.16981,
       "is_online": true
     },
     {
@@ -3573,31 +3573,10 @@
       "is_online": true
     },
     {
-      "id": "74bdd301-683c-4ea7-abf2-a5715dca8e17",
-      "name": "York Ave @ 63 St",
-      "lat": 40.761216,
-      "lng": -73.957815,
-      "is_online": true
-    },
-    {
-      "id": "70c286f0-78bc-43e4-9284-63ea2843c769",
-      "name": "Father Capodanno Blvd @ Ocean Ave",
-      "lat": 40.595264,
-      "lng": -74.062772,
-      "is_online": true
-    },
-    {
       "id": "b1f2ef94-28b2-4ec6-9e0b-1f938e8c65d0",
       "name": "C5-GCP-11_EB_at_64th_Ave-Ex10",
       "lat": 40.734074,
       "lng": -73.844484,
-      "is_online": true
-    },
-    {
-      "id": "82ff853c-50e3-403a-855b-5f17708a4f38",
-      "name": "Sands St @ Pearl St - quad - ptz - 1.10",
-      "lat": 40.700056,
-      "lng": -73.987778,
       "is_online": true
     },
     {
@@ -3615,6 +3594,13 @@
       "is_online": true
     },
     {
+      "id": "66533d67-7fe3-4250-b850-88c2fd7ec0e0",
+      "name": "Father Capodanno Blvd @ Midland Ave",
+      "lat": 40.570789,
+      "lng": -74.090294,
+      "is_online": true
+    },
+    {
       "id": "42c6ca34-6cbb-425e-ab5d-9dc3df0e3a4e",
       "name": "WBB - 6A NOR @ Above Columbia st ",
       "lat": 40.716315,
@@ -3629,10 +3615,17 @@
       "is_online": true
     },
     {
-      "id": "66533d67-7fe3-4250-b850-88c2fd7ec0e0",
-      "name": "Father Capodanno Blvd @ Midland Ave",
-      "lat": 40.570789,
-      "lng": -74.090294,
+      "id": "74bdd301-683c-4ea7-abf2-a5715dca8e17",
+      "name": "York Ave @ 63 St",
+      "lat": 40.761216,
+      "lng": -73.957815,
+      "is_online": true
+    },
+    {
+      "id": "70c286f0-78bc-43e4-9284-63ea2843c769",
+      "name": "Father Capodanno Blvd @ Ocean Ave",
+      "lat": 40.595264,
+      "lng": -74.062772,
       "is_online": true
     },
     {
@@ -3706,13 +3699,6 @@
       "is_online": true
     },
     {
-      "id": "bc2fd2da-1d56-46fa-a1ab-8674fac93877",
-      "name": "7 Ave @ 43 St - 64.186 - PTZ",
-      "lat": 40.756707,
-      "lng": -73.986442,
-      "is_online": true
-    },
-    {
       "id": "857e40b2-566a-4917-bc08-47920babf3f9",
       "name": "Rockaway Blvd @ Van Wyck Expy E S/R",
       "lat": 40.674354,
@@ -3727,17 +3713,10 @@
       "is_online": true
     },
     {
-      "id": "11ab327a-184e-4630-b510-485d18e4a896",
-      "name": "6 Ave @ 65 St - Ent EB BQE/Gowanus",
-      "lat": 40.6352,
-      "lng": -74.0171,
-      "is_online": true
-    },
-    {
-      "id": "aacb43bf-ed37-44c6-a2fe-8449a7851306",
-      "name": "5 Ave @ 35 St ",
-      "lat": 40.749128,
-      "lng": -73.984083,
+      "id": "bc2fd2da-1d56-46fa-a1ab-8674fac93877",
+      "name": "7 Ave @ 43 St - 64.186 - PTZ",
+      "lat": 40.756707,
+      "lng": -73.986442,
       "is_online": true
     },
     {
@@ -3755,10 +3734,10 @@
       "is_online": true
     },
     {
-      "id": "7be9623c-4f70-4815-bc54-5f0411491b83",
-      "name": "Narrows Rd South @ Fingerboard Rd",
-      "lat": 40.603647,
-      "lng": -74.069355,
+      "id": "2e43a9d0-1df8-4a38-ae20-2e0f359bb55d",
+      "name": "Flatbush Ave @ Empire Blvd",
+      "lat": 40.663093,
+      "lng": -73.96236,
       "is_online": true
     },
     {
@@ -3769,10 +3748,24 @@
       "is_online": true
     },
     {
+      "id": "aacb43bf-ed37-44c6-a2fe-8449a7851306",
+      "name": "5 Ave @ 35 St ",
+      "lat": 40.749128,
+      "lng": -73.984083,
+      "is_online": true
+    },
+    {
       "id": "67a4769b-dfb2-4a0d-9605-114df107646c",
       "name": "West St @ West Houston St",
       "lat": 40.729104,
       "lng": -74.010528,
+      "is_online": true
+    },
+    {
+      "id": "11ab327a-184e-4630-b510-485d18e4a896",
+      "name": "6 Ave @ 65 St - Ent EB BQE/Gowanus",
+      "lat": 40.6352,
+      "lng": -74.0171,
       "is_online": true
     },
     {
@@ -3787,6 +3780,13 @@
       "name": "C3-WSE-02-SB_at_Woodrow_Rd-Ex3",
       "lat": 40.540946,
       "lng": -74.224364,
+      "is_online": true
+    },
+    {
+      "id": "7be9623c-4f70-4815-bc54-5f0411491b83",
+      "name": "Narrows Rd South @ Fingerboard Rd",
+      "lat": 40.603647,
+      "lng": -74.069355,
       "is_online": true
     },
     {
@@ -3811,13 +3811,6 @@
       "is_online": true
     },
     {
-      "id": "2e43a9d0-1df8-4a38-ae20-2e0f359bb55d",
-      "name": "Flatbush Ave @ Empire Blvd",
-      "lat": 40.663093,
-      "lng": -73.96236,
-      "is_online": true
-    },
-    {
       "id": "9750737e-90f5-4681-9fef-a396f9992540",
       "name": "Woodhaven Blvd @ Metropolitan Ave",
       "lat": 40.711848,
@@ -3832,13 +3825,6 @@
       "is_online": true
     },
     {
-      "id": "be6b6830-b90d-40ab-98ab-9d67eb81e673",
-      "name": "3 Ave @ 65 St - Ent. EB BQE/Gowanus",
-      "lat": 40.6393,
-      "lng": -74.0236,
-      "is_online": true
-    },
-    {
       "id": "418ae598-7cdd-48ff-8aea-97fc3d312407",
       "name": "Atlantic Ave @ Clinton ST",
       "lat": 40.690208,
@@ -3850,6 +3836,13 @@
       "name": "Wythe Ave @ Williamsburg st E",
       "lat": 40.701095,
       "lng": -73.96085,
+      "is_online": true
+    },
+    {
+      "id": "3fa07801-69d7-4d21-a807-4156b1b6602a",
+      "name": "Hamilton Ave @ Hamilton Pl @ 15 St (N SR)",
+      "lat": 40.669201,
+      "lng": -73.99665,
       "is_online": true
     },
     {
@@ -3909,10 +3902,10 @@
       "is_online": true
     },
     {
-      "id": "3fa07801-69d7-4d21-a807-4156b1b6602a",
-      "name": "Hamilton Ave @ Hamilton Pl @ 15 St (N SR)",
-      "lat": 40.669201,
-      "lng": -73.99665,
+      "id": "a9fb8f19-98a1-4b2b-a920-a3537cc4908f",
+      "name": "Lexington Ave @ E 120 St",
+      "lat": 40.80105,
+      "lng": -73.939747,
       "is_online": true
     },
     {
@@ -3937,10 +3930,10 @@
       "is_online": true
     },
     {
-      "id": "a9fb8f19-98a1-4b2b-a920-a3537cc4908f",
-      "name": "Lexington Ave @ E 120 St",
-      "lat": 40.80105,
-      "lng": -73.939747,
+      "id": "be6b6830-b90d-40ab-98ab-9d67eb81e673",
+      "name": "3 Ave @ 65 St - Ent. EB BQE/Gowanus",
+      "lat": 40.6393,
+      "lng": -74.0236,
       "is_online": true
     },
     {
@@ -3993,10 +3986,10 @@
       "is_online": true
     },
     {
-      "id": "67a7ce68-80ad-46d3-930c-7cf200109be7",
-      "name": "Staten Island Expy @ Slosson Ave",
-      "lat": 40.611387,
-      "lng": -74.11665,
+      "id": "bca4a4b0-d73f-4937-9301-85ff8293bd94",
+      "name": "7 AVE @ 42 St",
+      "lat": 40.75609,
+      "lng": -73.9869,
       "is_online": true
     },
     {
@@ -4004,6 +3997,13 @@
       "name": "Beach Channel Dr @B 140 St",
       "lat": 40.57757,
       "lng": -73.859754,
+      "is_online": true
+    },
+    {
+      "id": "710191bf-5753-49f7-a524-d0db75526600",
+      "name": "Morningstar Rd @ Walker St",
+      "lat": 40.631138,
+      "lng": -74.146937,
       "is_online": true
     },
     {
@@ -4021,10 +4021,10 @@
       "is_online": true
     },
     {
-      "id": "710191bf-5753-49f7-a524-d0db75526600",
-      "name": "Morningstar Rd @ Walker St",
-      "lat": 40.631138,
-      "lng": -74.146937,
+      "id": "67a7ce68-80ad-46d3-930c-7cf200109be7",
+      "name": "Staten Island Expy @ Slosson Ave",
+      "lat": 40.611387,
+      "lng": -74.11665,
       "is_online": true
     },
     {
@@ -4035,10 +4035,10 @@
       "is_online": true
     },
     {
-      "id": "bca4a4b0-d73f-4937-9301-85ff8293bd94",
-      "name": "7 AVE @ 42 St",
-      "lat": 40.75609,
-      "lng": -73.9869,
+      "id": "9eca011a-81b1-4e4a-b44a-4ee2bc8affff",
+      "name": "Queens Midtown Tunnel Exit @ 37 St",
+      "lat": 40.747325,
+      "lng": -73.976079,
       "is_online": true
     },
     {
@@ -4070,13 +4070,6 @@
       "is_online": true
     },
     {
-      "id": "9eca011a-81b1-4e4a-b44a-4ee2bc8affff",
-      "name": "Queens Midtown Tunnel Exit @ 37 St",
-      "lat": 40.747325,
-      "lng": -73.976079,
-      "is_online": true
-    },
-    {
       "id": "77794e28-5ee9-4fdd-8c14-2615c46d8a40",
       "name": "BQE @ BROADWAY (37 Ave)",
       "lat": 40.74848,
@@ -4088,34 +4081,6 @@
       "name": "Rockefeller Plaza @ W 51 St",
       "lat": 40.75973,
       "lng": -73.97807,
-      "is_online": true
-    },
-    {
-      "id": "5e621a58-dade-4b9a-aef8-24b3038455a4",
-      "name": "Long Island Expy @ Greenpoint Ave",
-      "lat": 40.737146,
-      "lng": -73.930969,
-      "is_online": true
-    },
-    {
-      "id": "5352e130-4668-4be5-a7b9-9e1ce4ea6d4c",
-      "name": "3 Ave @ 42 St",
-      "lat": 40.7507631595424,
-      "lng": -73.9744615986273,
-      "is_online": true
-    },
-    {
-      "id": "5f1847a6-f7fa-4663-afb8-bcbcb93f0c69",
-      "name": "C2-BQE-12-WB_at_Furmn_St_LL-Ex28A",
-      "lat": 40.69995,
-      "lng": -73.996221,
-      "is_online": true
-    },
-    {
-      "id": "54e7c710-bdef-411d-801a-806060a418f6",
-      "name": "Father Capodanno Blvd @ 2000 FT N of Seaview Ave",
-      "lat": 40.583287,
-      "lng": -74.073717,
       "is_online": true
     },
     {
@@ -4133,6 +4098,20 @@
       "is_online": true
     },
     {
+      "id": "5f1847a6-f7fa-4663-afb8-bcbcb93f0c69",
+      "name": "C2-BQE-12-WB_at_Furmn_St_LL-Ex28A",
+      "lat": 40.69995,
+      "lng": -73.996221,
+      "is_online": true
+    },
+    {
+      "id": "5e621a58-dade-4b9a-aef8-24b3038455a4",
+      "name": "Long Island Expy @ Greenpoint Ave",
+      "lat": 40.737146,
+      "lng": -73.930969,
+      "is_online": true
+    },
+    {
       "id": "0360205b-183b-4dd3-a01f-e7f0deb5ff1f",
       "name": "Shore Front Pkwy @ Beach 108 St",
       "lat": 40.580181,
@@ -4144,6 +4123,20 @@
       "name": "Grand St (Borinquen PL) @ South 4 St",
       "lat": 40.710405,
       "lng": -73.958276,
+      "is_online": true
+    },
+    {
+      "id": "54e7c710-bdef-411d-801a-806060a418f6",
+      "name": "Father Capodanno Blvd @ 2000 FT N of Seaview Ave",
+      "lat": 40.583287,
+      "lng": -74.073717,
+      "is_online": true
+    },
+    {
+      "id": "5352e130-4668-4be5-a7b9-9e1ce4ea6d4c",
+      "name": "3 Ave @ 42 St",
+      "lat": 40.7507631595424,
+      "lng": -73.9744615986273,
       "is_online": true
     },
     {
@@ -4168,13 +4161,6 @@
       "is_online": true
     },
     {
-      "id": "426d2789-3f58-4c5b-9db6-1647db7c4b5a",
-      "name": "Belt Pkwy @ Erskine St",
-      "lat": 40.650918,
-      "lng": -73.865762,
-      "is_online": true
-    },
-    {
       "id": "6ab24015-2446-4410-b7a4-d8dd13ed2f8b",
       "name": "LIE @ College Point Blvd",
       "lat": 40.744001,
@@ -4189,10 +4175,17 @@
       "is_online": true
     },
     {
-      "id": "6024ac17-0c26-4435-96e5-560c41b920ad",
-      "name": "11 Ave @ 57 St",
-      "lat": 40.770316,
-      "lng": -73.991381,
+      "id": "e08c24be-e2fe-4d83-bc08-bf88cdebdd63",
+      "name": "Webster Ave @ E 180 St",
+      "lat": 40.851889,
+      "lng": -73.898344,
+      "is_online": true
+    },
+    {
+      "id": "7e13d5e6-bd1a-47af-ba28-39c50e2736c2",
+      "name": "Hylan Blvd @ Nelson Ave",
+      "lat": 40.542395,
+      "lng": -74.145885,
       "is_online": true
     },
     {
@@ -4203,10 +4196,17 @@
       "is_online": true
     },
     {
-      "id": "e08c24be-e2fe-4d83-bc08-bf88cdebdd63",
-      "name": "Webster Ave @ E 180 St",
-      "lat": 40.851889,
-      "lng": -73.898344,
+      "id": "3f04a686-f97c-4187-8968-cb09265e08ff",
+      "name": "Central Park @ 72nd St Post 37",
+      "lat": 40.770785,
+      "lng": -73.978337,
+      "is_online": true
+    },
+    {
+      "id": "6024ac17-0c26-4435-96e5-560c41b920ad",
+      "name": "11 Ave @ 57 St",
+      "lat": 40.770316,
+      "lng": -73.991381,
       "is_online": true
     },
     {
@@ -4214,13 +4214,6 @@
       "name": "Cross Island Pkwy @ Braddock Ave\u00a0",
       "lat": 40.725456,
       "lng": -73.724261,
-      "is_online": true
-    },
-    {
-      "id": "3f04a686-f97c-4187-8968-cb09265e08ff",
-      "name": "Central Park @ 72nd St Post 37",
-      "lat": 40.770785,
-      "lng": -73.978337,
       "is_online": true
     },
     {
@@ -4238,10 +4231,10 @@
       "is_online": true
     },
     {
-      "id": "7e13d5e6-bd1a-47af-ba28-39c50e2736c2",
-      "name": "Hylan Blvd @ Nelson Ave",
-      "lat": 40.542395,
-      "lng": -74.145885,
+      "id": "88895623-f6fa-4509-a927-8eae076725da",
+      "name": "Ft. Hamilton Pkwy @ McDonald Ave",
+      "lat": 40.647697,
+      "lng": -73.980373,
       "is_online": true
     },
     {
@@ -4273,20 +4266,6 @@
       "is_online": true
     },
     {
-      "id": "88895623-f6fa-4509-a927-8eae076725da",
-      "name": "Ft. Hamilton Pkwy @ McDonald Ave",
-      "lat": 40.647697,
-      "lng": -73.980373,
-      "is_online": true
-    },
-    {
-      "id": "8cd15417-5b79-4065-9165-4b6ff0ff3f53",
-      "name": "Broadway @ 46 St- Quad West",
-      "lat": 40.75872,
-      "lng": -73.98539,
-      "is_online": true
-    },
-    {
       "id": "2589c0d6-c389-4861-b812-4ae68f560eba",
       "name": "46 St Bet. 5 Ave & Madison Ave",
       "lat": 40.7557483,
@@ -4298,6 +4277,13 @@
       "name": "WBB - 5 NOR-5 @ Delancey St North/FDR",
       "lat": 40.715043,
       "lng": -73.976486,
+      "is_online": true
+    },
+    {
+      "id": "8cd15417-5b79-4065-9165-4b6ff0ff3f53",
+      "name": "Broadway @ 46 St- Quad West",
+      "lat": 40.75872,
+      "lng": -73.98539,
       "is_online": true
     },
     {
@@ -4315,17 +4301,24 @@
       "is_online": true
     },
     {
-      "id": "62380b5a-8960-4c2b-9125-d7f088605a7f",
-      "name": "Grand Concourse @ E 149 St",
-      "lat": 40.81857,
-      "lng": -73.927322,
+      "id": "63bf5db0-582d-4482-ad51-52338c7f9906",
+      "name": "3 Ave @ 14 St",
+      "lat": 40.733275,
+      "lng": -73.987279,
       "is_online": true
     },
     {
-      "id": "5531396b-856d-429b-8bde-a845ef87aead",
-      "name": "Henry Hudson @ 158 St",
-      "lat": 40.835892,
-      "lng": -73.948717,
+      "id": "c6d82dbd-1c49-478f-819f-a38c1826b628",
+      "name": "Canal St @ 6 Ave ",
+      "lat": 40.721872,
+      "lng": -74.005346,
+      "is_online": true
+    },
+    {
+      "id": "05468f62-4092-4ff5-9bb6-0f70e56ff544",
+      "name": "2 Ave @ 49 St",
+      "lat": 40.75426,
+      "lng": -73.968991,
       "is_online": true
     },
     {
@@ -4336,10 +4329,10 @@
       "is_online": true
     },
     {
-      "id": "05468f62-4092-4ff5-9bb6-0f70e56ff544",
-      "name": "2 Ave @ 49 St",
-      "lat": 40.75426,
-      "lng": -73.968991,
+      "id": "62380b5a-8960-4c2b-9125-d7f088605a7f",
+      "name": "Grand Concourse @ E 149 St",
+      "lat": 40.81857,
+      "lng": -73.927322,
       "is_online": true
     },
     {
@@ -4354,27 +4347,6 @@
       "name": "3 Ave @ 57 St",
       "lat": 40.760252895987,
       "lng": -73.967542473241,
-      "is_online": true
-    },
-    {
-      "id": "c6d82dbd-1c49-478f-819f-a38c1826b628",
-      "name": "Canal St @ 6 Ave ",
-      "lat": 40.721872,
-      "lng": -74.005346,
-      "is_online": true
-    },
-    {
-      "id": "63bf5db0-582d-4482-ad51-52338c7f9906",
-      "name": "3 Ave @ 14 St",
-      "lat": 40.733275,
-      "lng": -73.987279,
-      "is_online": true
-    },
-    {
-      "id": "c5040f93-f4ec-4803-8370-8b931b0443e2",
-      "name": "FDR Dr @ 64 St",
-      "lat": 40.761186,
-      "lng": -73.955676,
       "is_online": true
     },
     {
@@ -4406,6 +4378,13 @@
       "is_online": true
     },
     {
+      "id": "c5040f93-f4ec-4803-8370-8b931b0443e2",
+      "name": "FDR Dr @ 64 St",
+      "lat": 40.761186,
+      "lng": -73.955676,
+      "is_online": true
+    },
+    {
       "id": "6504ada3-3a93-4811-b2cd-31c377066f66",
       "name": "C5-LIE-17-EB_at_GCP-Ex22A_GCP",
       "lat": 40.740069,
@@ -4420,10 +4399,17 @@
       "is_online": true
     },
     {
-      "id": "9e3164a8-1c63-4790-bc24-f9d752f3ae41",
-      "name": "Belt Pkwy @ Flatbush Ave",
-      "lat": 40.595641,
-      "lng": -73.907647,
+      "id": "9e3e26ae-d49f-4f64-ba99-113b779c25a2",
+      "name": "Park Ave @ 53 St",
+      "lat": 40.759067,
+      "lng": -73.97261,
+      "is_online": true
+    },
+    {
+      "id": "074b4e06-5090-47a5-b672-8b15780c9255",
+      "name": "2 Ave @ 79 St",
+      "lat": 40.773298,
+      "lng": -73.955022,
       "is_online": true
     },
     {
@@ -4434,24 +4420,10 @@
       "is_online": true
     },
     {
-      "id": "9e3e26ae-d49f-4f64-ba99-113b779c25a2",
-      "name": "Park Ave @ 53 St",
-      "lat": 40.759067,
-      "lng": -73.97261,
-      "is_online": true
-    },
-    {
       "id": "326b2bab-d277-4c5a-9778-a7af791ad151",
       "name": "9 Ave @ 37 St",
       "lat": 40.7552720843545,
       "lng": -73.9948547204017,
-      "is_online": true
-    },
-    {
-      "id": "03a8a2da-3ac2-45aa-a5ba-4ff7d1ecbd22",
-      "name": "5 Ave @ 47 St",
-      "lat": 40.756682,
-      "lng": -73.978578,
       "is_online": true
     },
     {
@@ -4469,24 +4441,17 @@
       "is_online": true
     },
     {
-      "id": "9d7c4525-fba3-4ffe-ae79-f814f7dccf4e",
-      "name": "Roosevelt Ave @ Broadway & \u00a074 st",
-      "lat": 40.746808,
-      "lng": -73.891632,
-      "is_online": true
-    },
-    {
-      "id": "074b4e06-5090-47a5-b672-8b15780c9255",
-      "name": "2 Ave @ 79 St",
-      "lat": 40.773298,
-      "lng": -73.955022,
-      "is_online": true
-    },
-    {
       "id": "a356e2c6-7d95-4d93-85c1-da3d05485d8c",
       "name": "MADISON @ 34 ST",
       "lat": 40.7477755134971,
       "lng": -73.9829511142234,
+      "is_online": true
+    },
+    {
+      "id": "abb47d30-e011-47bc-ac00-622924bc5acd",
+      "name": "Belt Pkwy @ Cropsey Ave",
+      "lat": 40.584105,
+      "lng": -73.986885,
       "is_online": true
     },
     {
@@ -4497,10 +4462,10 @@
       "is_online": true
     },
     {
-      "id": "abb47d30-e011-47bc-ac00-622924bc5acd",
-      "name": "Belt Pkwy @ Cropsey Ave",
-      "lat": 40.584105,
-      "lng": -73.986885,
+      "id": "9d7c4525-fba3-4ffe-ae79-f814f7dccf4e",
+      "name": "Roosevelt Ave @ Broadway & \u00a074 st",
+      "lat": 40.746808,
+      "lng": -73.891632,
       "is_online": true
     },
     {
@@ -4515,6 +4480,13 @@
       "name": "Bushwick Ave @ Cooper St",
       "lat": 40.684818,
       "lng": -73.910158,
+      "is_online": true
+    },
+    {
+      "id": "9e3164a8-1c63-4790-bc24-f9d752f3ae41",
+      "name": "Belt Pkwy @ Flatbush Ave",
+      "lat": 40.595641,
+      "lng": -73.907647,
       "is_online": true
     },
     {
@@ -4539,13 +4511,6 @@
       "is_online": true
     },
     {
-      "id": "e38f2549-cdbf-4d78-a0c6-d71e5421ac1e",
-      "name": "Bruckner Expy @ Sheridian Blvd",
-      "lat": 40.82215,
-      "lng": -73.88803,
-      "is_online": true
-    },
-    {
       "id": "bdf81be6-bce0-4dfc-91d4-946647f2553e",
       "name": "Woodhaven Blvd @ Liberty Ave",
       "lat": 40.680171,
@@ -4567,10 +4532,10 @@
       "is_online": true
     },
     {
-      "id": "e64ec820-69c4-4cc9-b573-4d7d66c4a7eb",
-      "name": "Atlantic Ave @ Boerum Pl",
-      "lat": 40.689102,
-      "lng": -73.990748,
+      "id": "b995be5a-a469-4cf6-b2ee-197e8e9eecd9",
+      "name": "Cross Bay Blvd @ 20 Rd",
+      "lat": 40.598884,
+      "lng": -73.820711,
       "is_online": true
     },
     {
@@ -4578,6 +4543,13 @@
       "name": "QBB Uramp @ 23 St",
       "lat": 40.75147,
       "lng": -73.942071,
+      "is_online": true
+    },
+    {
+      "id": "b47d139f-69ae-427e-86b4-f970f9e990e1",
+      "name": "Flushing Ave @ Grand Ave & 64 St",
+      "lat": 40.722749,
+      "lng": -73.901592,
       "is_online": true
     },
     {
@@ -4602,10 +4574,10 @@
       "is_online": true
     },
     {
-      "id": "b995be5a-a469-4cf6-b2ee-197e8e9eecd9",
-      "name": "Cross Bay Blvd @ 20 Rd",
-      "lat": 40.598884,
-      "lng": -73.820711,
+      "id": "e64ec820-69c4-4cc9-b573-4d7d66c4a7eb",
+      "name": "Atlantic Ave @ Boerum Pl",
+      "lat": 40.689102,
+      "lng": -73.990748,
       "is_online": true
     },
     {
@@ -4623,17 +4595,17 @@
       "is_online": true
     },
     {
+      "id": "e38f2549-cdbf-4d78-a0c6-d71e5421ac1e",
+      "name": "Bruckner Expy @ Sheridian Blvd",
+      "lat": 40.82215,
+      "lng": -73.88803,
+      "is_online": true
+    },
+    {
       "id": "ca545979-d0c1-4735-88d6-61b6311bb6bc",
       "name": "Henry Hudson Pkwy @ 125 St",
       "lat": 40.818617,
       "lng": -73.96099,
-      "is_online": true
-    },
-    {
-      "id": "b9c20141-52ca-43a1-a7df-c2577ca384b6",
-      "name": "Queens Plaza North @ East 21 st",
-      "lat": 40.75258,
-      "lng": -73.94375,
       "is_online": true
     },
     {
@@ -4644,17 +4616,10 @@
       "is_online": true
     },
     {
-      "id": "b47d139f-69ae-427e-86b4-f970f9e990e1",
-      "name": "Flushing Ave @ Grand Ave & 64 St",
-      "lat": 40.722749,
-      "lng": -73.901592,
-      "is_online": true
-    },
-    {
-      "id": "bff66919-97a3-47ca-b16d-ca07ff93a546",
-      "name": "Lexington Ave @ 23 St",
-      "lat": 40.7395059171263,
-      "lng": -73.9847405603646,
+      "id": "b9c20141-52ca-43a1-a7df-c2577ca384b6",
+      "name": "Queens Plaza North @ East 21 st",
+      "lat": 40.75258,
+      "lng": -73.94375,
       "is_online": true
     },
     {
@@ -4665,17 +4630,10 @@
       "is_online": true
     },
     {
-      "id": "f9608ba1-608f-4dad-a8aa-9a9c1978b363",
-      "name": "McDonald Ave @ 10th Ave / 20th St",
-      "lat": 40.6553,
-      "lng": -73.9817,
-      "is_online": true
-    },
-    {
-      "id": "9f6b60c8-b940-4eec-a3c5-4b60d24c751b",
-      "name": "YORK AVENUE @ EAST 60 STREET",
-      "lat": 40.759303,
-      "lng": -73.959266,
+      "id": "1f81dbf0-4360-49fd-b768-b1a09d730eb1",
+      "name": "Gowanus Expy @ 7 Ave & 67 St",
+      "lat": 40.633188,
+      "lng": -74.016338,
       "is_online": true
     },
     {
@@ -4686,17 +4644,10 @@
       "is_online": true
     },
     {
-      "id": "1f81dbf0-4360-49fd-b768-b1a09d730eb1",
-      "name": "Gowanus Expy @ 7 Ave & 67 St",
-      "lat": 40.633188,
-      "lng": -74.016338,
-      "is_online": true
-    },
-    {
-      "id": "2bc8aef2-fc97-47e0-84cd-1efc8ee21bfe",
-      "name": "10 Ave @ W 34 St",
-      "lat": 40.754591,
-      "lng": -73.999142,
+      "id": "f9608ba1-608f-4dad-a8aa-9a9c1978b363",
+      "name": "McDonald Ave @ 10th Ave / 20th St",
+      "lat": 40.6553,
+      "lng": -73.9817,
       "is_online": true
     },
     {
@@ -4721,10 +4672,17 @@
       "is_online": true
     },
     {
-      "id": "374c2047-3868-47e0-9767-a1a701d3fc67",
-      "name": "Bay Parkway @ Benson Ave",
-      "lat": 40.6003,
-      "lng": -73.9955,
+      "id": "2bc8aef2-fc97-47e0-84cd-1efc8ee21bfe",
+      "name": "10 Ave @ W 34 St",
+      "lat": 40.754591,
+      "lng": -73.999142,
+      "is_online": true
+    },
+    {
+      "id": "9f6b60c8-b940-4eec-a3c5-4b60d24c751b",
+      "name": "YORK AVENUE @ EAST 60 STREET",
+      "lat": 40.759303,
+      "lng": -73.959266,
       "is_online": true
     },
     {
@@ -4735,10 +4693,10 @@
       "is_online": true
     },
     {
-      "id": "1546f761-039c-4b5c-af5e-75c83c9f603f",
-      "name": "Lexington Ave @ 42 St",
-      "lat": 40.7514494972593,
-      "lng": -73.976060779701,
+      "id": "bff66919-97a3-47ca-b16d-ca07ff93a546",
+      "name": "Lexington Ave @ 23 St",
+      "lat": 40.7395059171263,
+      "lng": -73.9847405603646,
       "is_online": true
     },
     {
@@ -4749,6 +4707,13 @@
       "is_online": true
     },
     {
+      "id": "374c2047-3868-47e0-9767-a1a701d3fc67",
+      "name": "Bay Parkway @ Benson Ave",
+      "lat": 40.6003,
+      "lng": -73.9955,
+      "is_online": true
+    },
+    {
       "id": "f865d9bf-0062-4d43-9c16-2a862d8af4f0",
       "name": "9 Ave @ 45 St",
       "lat": 40.760533,
@@ -4756,10 +4721,24 @@
       "is_online": true
     },
     {
-      "id": "db1570e7-17a4-4916-9f42-cc8ca17aa42e",
-      "name": "Flatbush Ave Bet. 3 Ave & Fulton St",
-      "lat": 40.687106,
-      "lng": -73.97967,
+      "id": "ad00e0d3-02f2-4578-b0f1-b9d176d117d1",
+      "name": "Richmond Ave @ Signs Rd - quad - ptz - 0.138",
+      "lat": 40.60171,
+      "lng": -74.16325,
+      "is_online": true
+    },
+    {
+      "id": "1546f761-039c-4b5c-af5e-75c83c9f603f",
+      "name": "Lexington Ave @ 42 St",
+      "lat": 40.7514494972593,
+      "lng": -73.976060779701,
+      "is_online": true
+    },
+    {
+      "id": "c145d543-b5f5-4dec-9bb8-7866eafdf054",
+      "name": "Exterior St @ 3 Ave",
+      "lat": 40.809314,
+      "lng": -73.929538,
       "is_online": true
     },
     {
@@ -4784,10 +4763,10 @@
       "is_online": true
     },
     {
-      "id": "c145d543-b5f5-4dec-9bb8-7866eafdf054",
-      "name": "Exterior St @ 3 Ave",
-      "lat": 40.809314,
-      "lng": -73.929538,
+      "id": "34616ac5-0cc5-4b86-ac7a-82c77238a536",
+      "name": "West st and Chambers",
+      "lat": 40.717179,
+      "lng": -74.012897,
       "is_online": true
     },
     {
@@ -4826,10 +4805,17 @@
       "is_online": true
     },
     {
-      "id": "34616ac5-0cc5-4b86-ac7a-82c77238a536",
-      "name": "West st and Chambers",
-      "lat": 40.717179,
-      "lng": -74.012897,
+      "id": "db1570e7-17a4-4916-9f42-cc8ca17aa42e",
+      "name": "Flatbush Ave Bet. 3 Ave & Fulton St",
+      "lat": 40.687106,
+      "lng": -73.97967,
+      "is_online": true
+    },
+    {
+      "id": "42799ffa-1718-43ff-947f-9b678cbf41c5",
+      "name": "Grand St. @ Clinton St",
+      "lat": 40.71597,
+      "lng": -73.986695,
       "is_online": true
     },
     {
@@ -4868,24 +4854,17 @@
       "is_online": true
     },
     {
-      "id": "c34ca47e-e375-4b9f-a8d7-f9737566b783",
-      "name": "6 Ave @ 42 St",
-      "lat": 40.7548488195947,
-      "lng": -73.9841249380499,
-      "is_online": true
-    },
-    {
-      "id": "cbdd2872-4e00-4699-9679-871bc2c30834",
-      "name": "Hamilton Ave @ Hicks St",
-      "lat": 40.680102,
-      "lng": -74.003745,
-      "is_online": true
-    },
-    {
       "id": "74707723-013b-4bf1-9a8b-c209dbf71984",
       "name": "Bushwick Ave @ Gates Ave",
       "lat": 40.690593,
       "lng": -73.918328,
+      "is_online": true
+    },
+    {
+      "id": "c34ca47e-e375-4b9f-a8d7-f9737566b783",
+      "name": "6 Ave @ 42 St",
+      "lat": 40.7548488195947,
+      "lng": -73.9841249380499,
       "is_online": true
     },
     {
@@ -4896,10 +4875,10 @@
       "is_online": true
     },
     {
-      "id": "cd229284-a743-4ac4-9430-366f11e68d6c",
-      "name": "Irving Pl @ 14 St",
-      "lat": 40.733984,
-      "lng": -73.988693,
+      "id": "cd52aa01-1d36-4d0a-bf03-79cb78ffadae",
+      "name": "Sands St @ Jay St - quad - 149.27",
+      "lat": 40.699972,
+      "lng": -73.986858,
       "is_online": true
     },
     {
@@ -4910,10 +4889,10 @@
       "is_online": true
     },
     {
-      "id": "e5cd3feb-ca2f-4108-b6ae-678b5ec32dab",
-      "name": "Webster Ave @ E 165",
-      "lat": 40.827872,
-      "lng": -73.912005,
+      "id": "cd229284-a743-4ac4-9430-366f11e68d6c",
+      "name": "Irving Pl @ 14 St",
+      "lat": 40.733984,
+      "lng": -73.988693,
       "is_online": true
     },
     {
@@ -4938,10 +4917,10 @@
       "is_online": true
     },
     {
-      "id": "cd52aa01-1d36-4d0a-bf03-79cb78ffadae",
-      "name": "Sands St @ Jay St - quad - 149.27",
-      "lat": 40.699972,
-      "lng": -73.986858,
+      "id": "e5cd3feb-ca2f-4108-b6ae-678b5ec32dab",
+      "name": "Webster Ave @ E 165",
+      "lat": 40.827872,
+      "lng": -73.912005,
       "is_online": true
     },
     {
@@ -4956,6 +4935,13 @@
       "name": "7 Ave NB @ Bay Ridge Pkwy",
       "lat": 40.6264,
       "lng": -74.0178,
+      "is_online": true
+    },
+    {
+      "id": "cbdd2872-4e00-4699-9679-871bc2c30834",
+      "name": "Hamilton Ave @ Hicks St",
+      "lat": 40.680102,
+      "lng": -74.003745,
       "is_online": true
     },
     {
@@ -4980,6 +4966,13 @@
       "is_online": true
     },
     {
+      "id": "cde75072-a814-46b4-8785-765b314c43e8",
+      "name": "Korean War Veterans Pkwy @ Arden Ave",
+      "lat": 40.546677,
+      "lng": -74.180783,
+      "is_online": true
+    },
+    {
       "id": "6c1d7768-9e5f-4541-99c4-77dc8fac932b",
       "name": "C3-SIE-03-WB_at_South_Ave-Ex5",
       "lat": 40.621422,
@@ -4994,13 +4987,6 @@
       "is_online": true
     },
     {
-      "id": "8255d395-eadd-46c6-87ad-f6c9340753a7",
-      "name": "Belt Pkwy @ Rockaway Parkway ",
-      "lat": 40.630008,
-      "lng": -73.886455,
-      "is_online": true
-    },
-    {
       "id": "78292730-3cfe-4f84-a6f7-d438f684849a",
       "name": "Northern Blvd @ Junction Blvd",
       "lat": 40.756845,
@@ -5008,31 +4994,10 @@
       "is_online": true
     },
     {
-      "id": "d45fb588-de4c-4139-9e27-5b2d4c371b3d",
-      "name": "York Ave @ 72 St",
-      "lat": 40.76687,
-      "lng": -73.9538,
-      "is_online": true
-    },
-    {
-      "id": "cd949f21-54b2-4d11-8aae-4ffba8654271",
-      "name": "5 Ave @ E 60 St",
-      "lat": 40.764959,
-      "lng": -73.972578,
-      "is_online": true
-    },
-    {
       "id": "77ea2042-4c1b-4a2c-b861-88dfa9f579f8",
       "name": "C5-LIE-11-EB_at_60th_St-Ex18",
       "lat": 40.726307,
       "lng": -73.905287,
-      "is_online": true
-    },
-    {
-      "id": "cde75072-a814-46b4-8785-765b314c43e8",
-      "name": "Korean War Veterans Pkwy @ Arden Ave",
-      "lat": 40.546677,
-      "lng": -74.180783,
       "is_online": true
     },
     {
@@ -5050,10 +5015,24 @@
       "is_online": true
     },
     {
+      "id": "8255d395-eadd-46c6-87ad-f6c9340753a7",
+      "name": "Belt Pkwy @ Rockaway Parkway ",
+      "lat": 40.630008,
+      "lng": -73.886455,
+      "is_online": true
+    },
+    {
       "id": "7ae83f13-3d0e-4fd3-bc88-6fc41bde04c3",
       "name": "Cross Island Pkwy @ Union Tpke",
       "lat": 40.740169,
       "lng": -73.726501,
+      "is_online": true
+    },
+    {
+      "id": "d45fb588-de4c-4139-9e27-5b2d4c371b3d",
+      "name": "York Ave @ 72 St",
+      "lat": 40.76687,
+      "lng": -73.9538,
       "is_online": true
     },
     {
@@ -5075,6 +5054,13 @@
       "name": "Hempstead Ave @ Cross Island Pkwy (Quad)",
       "lat": 40.710893,
       "lng": -73.727435,
+      "is_online": true
+    },
+    {
+      "id": "cd949f21-54b2-4d11-8aae-4ffba8654271",
+      "name": "5 Ave @ E 60 St",
+      "lat": 40.764959,
+      "lng": -73.972578,
       "is_online": true
     },
     {
@@ -5106,10 +5092,10 @@
       "is_online": true
     },
     {
-      "id": "76c47885-cc54-4e0d-989c-01cf1256dd1a",
-      "name": "Jackson Ave @ 11 ST",
-      "lat": 40.74327,
-      "lng": -73.95146,
+      "id": "805528c0-be4f-4dc0-a150-d2b38bca189f",
+      "name": "Cross Bay Blvd @ Wildlife Refuge",
+      "lat": 40.61998,
+      "lng": -73.8257,
       "is_online": true
     },
     {
@@ -5131,13 +5117,6 @@
       "name": "Galvin Ave @ W 40 St",
       "lat": 40.7588,
       "lng": -73.9976,
-      "is_online": true
-    },
-    {
-      "id": "d016d3ce-4399-4487-a1a8-2c16620a251d",
-      "name": "Rockaway Pkwy @ Seaview Ave",
-      "lat": 40.633783,
-      "lng": -73.889428,
       "is_online": true
     },
     {
@@ -5204,10 +5183,10 @@
       "is_online": true
     },
     {
-      "id": "805528c0-be4f-4dc0-a150-d2b38bca189f",
-      "name": "Cross Bay Blvd @ Wildlife Refuge",
-      "lat": 40.61998,
-      "lng": -73.8257,
+      "id": "76c47885-cc54-4e0d-989c-01cf1256dd1a",
+      "name": "Jackson Ave @ 11 ST",
+      "lat": 40.74327,
+      "lng": -73.95146,
       "is_online": true
     },
     {
@@ -5225,24 +5204,10 @@
       "is_online": true
     },
     {
-      "id": "7980448b-0d57-49ad-8b87-50174e5d3065",
-      "name": "Richmond Ave @ Arthur Kill Rd - quad - ptz - 141.131",
-      "lat": 40.56106,
-      "lng": -74.17012,
-      "is_online": true
-    },
-    {
-      "id": "79f45918-c13e-4357-9ccb-9e3e7ea5b6af",
-      "name": "1 Ave @ 57 st",
-      "lat": 40.75823,
-      "lng": -73.96289,
-      "is_online": true
-    },
-    {
-      "id": "db84e6bd-1436-4213-bbfb-f6e0ceab38c7",
-      "name": "West Houston @ Varick St",
-      "lat": 40.7286,
-      "lng": -74.005356,
+      "id": "d016d3ce-4399-4487-a1a8-2c16620a251d",
+      "name": "Rockaway Pkwy @ Seaview Ave",
+      "lat": 40.633783,
+      "lng": -73.889428,
       "is_online": true
     },
     {
@@ -5253,6 +5218,13 @@
       "is_online": true
     },
     {
+      "id": "dfc5bbff-683c-483d-bed5-8ff2b7c4781b",
+      "name": "Harlem River Dr @ 150 St",
+      "lat": 40.824074,
+      "lng": -73.934464,
+      "is_online": true
+    },
+    {
       "id": "b55781b8-827c-40e3-b094-27c289d22f7a",
       "name": "10 Ave @ 42 St",
       "lat": 40.759663,
@@ -5260,10 +5232,17 @@
       "is_online": true
     },
     {
-      "id": "8c13c3b4-b227-4278-9beb-e58314c042d5",
-      "name": "Flushing Ave @ 61 St",
-      "lat": 40.721009,
-      "lng": -73.904092,
+      "id": "db84e6bd-1436-4213-bbfb-f6e0ceab38c7",
+      "name": "West Houston @ Varick St",
+      "lat": 40.7286,
+      "lng": -74.005356,
+      "is_online": true
+    },
+    {
+      "id": "79f45918-c13e-4357-9ccb-9e3e7ea5b6af",
+      "name": "1 Ave @ 57 st",
+      "lat": 40.75823,
+      "lng": -73.96289,
       "is_online": true
     },
     {
@@ -5309,10 +5288,10 @@
       "is_online": true
     },
     {
-      "id": "80976618-bbf8-4e7a-8a9d-095f3594244c",
-      "name": "Hylan Blvd @ Bay St",
-      "lat": 40.61405,
-      "lng": -74.066176,
+      "id": "62ecb539-5e6c-40ff-a771-ea77153cc4ed",
+      "name": "Rockefeller Plz @ 48 St (between 5 Ave and 6 Ave)",
+      "lat": 40.757839,
+      "lng": -73.979362,
       "is_online": true
     },
     {
@@ -5320,13 +5299,6 @@
       "name": "Broadway @ 145 St",
       "lat": 40.826446,
       "lng": -73.950423,
-      "is_online": true
-    },
-    {
-      "id": "dfc5bbff-683c-483d-bed5-8ff2b7c4781b",
-      "name": "Harlem River Dr @ 150 St",
-      "lat": 40.824074,
-      "lng": -73.934464,
       "is_online": true
     },
     {
@@ -5344,17 +5316,31 @@
       "is_online": true
     },
     {
-      "id": "62ecb539-5e6c-40ff-a771-ea77153cc4ed",
-      "name": "Rockefeller Plz @ 48 St (between 5 Ave and 6 Ave)",
-      "lat": 40.757839,
-      "lng": -73.979362,
+      "id": "80976618-bbf8-4e7a-8a9d-095f3594244c",
+      "name": "Hylan Blvd @ Bay St",
+      "lat": 40.61405,
+      "lng": -74.066176,
       "is_online": true
     },
     {
-      "id": "93dea5a7-a63f-4415-ae12-f32b62540f11",
-      "name": "Kenmare St @ Cleveland pl",
-      "lat": 40.72147,
-      "lng": -73.9974,
+      "id": "7980448b-0d57-49ad-8b87-50174e5d3065",
+      "name": "Richmond Ave @ Arthur Kill Rd - quad - ptz - 141.131",
+      "lat": 40.56106,
+      "lng": -74.17012,
+      "is_online": true
+    },
+    {
+      "id": "8c13c3b4-b227-4278-9beb-e58314c042d5",
+      "name": "Flushing Ave @ 61 St",
+      "lat": 40.721009,
+      "lng": -73.904092,
+      "is_online": true
+    },
+    {
+      "id": "936fce3c-14c3-42c2-8e0d-7bce5a81ecc6",
+      "name": "Hylan Blvd @ Seguine Ave",
+      "lat": 40.519122,
+      "lng": -74.197091,
       "is_online": true
     },
     {
@@ -5379,24 +5365,10 @@
       "is_online": true
     },
     {
-      "id": "936fce3c-14c3-42c2-8e0d-7bce5a81ecc6",
-      "name": "Hylan Blvd @ Seguine Ave",
-      "lat": 40.519122,
-      "lng": -74.197091,
-      "is_online": true
-    },
-    {
       "id": "82ccb93a-fe0d-4e92-8419-64336edf761e",
       "name": "C2-BQE-10-WB_at_State_St_UP-Ex27",
       "lat": 40.692535,
       "lng": -73.999642,
-      "is_online": true
-    },
-    {
-      "id": "dbbf45f6-7d87-46fa-825f-454a7e2bbcad",
-      "name": "Broadway @ 46 St- Quad East",
-      "lat": 40.7587,
-      "lng": -73.985348,
       "is_online": true
     },
     {
@@ -5421,10 +5393,24 @@
       "is_online": true
     },
     {
+      "id": "93dea5a7-a63f-4415-ae12-f32b62540f11",
+      "name": "Kenmare St @ Cleveland pl",
+      "lat": 40.72147,
+      "lng": -73.9974,
+      "is_online": true
+    },
+    {
       "id": "d1e071f1-57c6-4e6a-b813-0c50b90f7b1a",
       "name": "Jackson Ave @ 42 Rd",
       "lat": 40.74823,
       "lng": -73.93926,
+      "is_online": true
+    },
+    {
+      "id": "dbbf45f6-7d87-46fa-825f-454a7e2bbcad",
+      "name": "Broadway @ 46 St- Quad East",
+      "lat": 40.7587,
+      "lng": -73.985348,
       "is_online": true
     },
     {
@@ -5435,17 +5421,17 @@
       "is_online": true
     },
     {
-      "id": "822f0cb4-827d-41cd-8f35-2b328a8c1d24",
-      "name": "Northern Blvd @ 108 St",
-      "lat": 40.757824,
-      "lng": -73.861028,
-      "is_online": true
-    },
-    {
       "id": "82b0f566-cab5-4366-bc3a-67f82cc4fec7",
       "name": "Bruckner Blvd @ Lincoln Ave",
       "lat": 40.807681,
       "lng": -73.929512,
+      "is_online": true
+    },
+    {
+      "id": "822f0cb4-827d-41cd-8f35-2b328a8c1d24",
+      "name": "Northern Blvd @ 108 St",
+      "lat": 40.757824,
+      "lng": -73.861028,
       "is_online": true
     },
     {
@@ -5477,6 +5463,13 @@
       "is_online": true
     },
     {
+      "id": "8246cf40-87f5-4f3a-b987-369e38a2d450",
+      "name": "Staten Island Expy @ Forest Ave ",
+      "lat": 40.6253,
+      "lng": -74.1779,
+      "is_online": true
+    },
+    {
       "id": "b591a4be-a1aa-4978-ab2c-be4a17eb190e",
       "name": "Fordham Rd @ Major Deegan Expy",
       "lat": 40.861906,
@@ -5491,6 +5484,13 @@
       "is_online": true
     },
     {
+      "id": "dfac53ae-0460-409d-8514-6db67de9aff3",
+      "name": "Bronx River Pkwy @ 233 St",
+      "lat": 40.89481,
+      "lng": -73.86174,
+      "is_online": true
+    },
+    {
       "id": "843a0580-a31d-4e5b-90c5-c3875afdfa96",
       "name": "3rd Camera North Bound BPU",
       "lat": 40.703181,
@@ -5498,17 +5498,17 @@
       "is_online": true
     },
     {
-      "id": "c74510ed-35cf-4908-ad10-f2c9575cc853",
-      "name": "Hamilton Ave @ Henry St",
-      "lat": 40.678408,
-      "lng": -74.002253,
-      "is_online": true
-    },
-    {
       "id": "defa5e30-d6c7-4582-9ceb-03ff0fe7b93a",
       "name": "9 Ave @ 34 St",
       "lat": 40.7534082474864,
       "lng": -73.9963142012874,
+      "is_online": true
+    },
+    {
+      "id": "d67e45e9-034f-4bd9-9bc3-12d07a12af48",
+      "name": "3 Ave @ 114 St",
+      "lat": 40.7966,
+      "lng": -73.9408,
       "is_online": true
     },
     {
@@ -5523,6 +5523,13 @@
       "name": "MHB-21 Manh N URDWY @ Arch",
       "lat": 40.708881,
       "lng": -73.991336,
+      "is_online": true
+    },
+    {
+      "id": "c74510ed-35cf-4908-ad10-f2c9575cc853",
+      "name": "Hamilton Ave @ Henry St",
+      "lat": 40.678408,
+      "lng": -74.002253,
       "is_online": true
     },
     {
@@ -5547,20 +5554,6 @@
       "is_online": true
     },
     {
-      "id": "d67e45e9-034f-4bd9-9bc3-12d07a12af48",
-      "name": "3 Ave @ 114 St",
-      "lat": 40.7966,
-      "lng": -73.9408,
-      "is_online": true
-    },
-    {
-      "id": "8246cf40-87f5-4f3a-b987-369e38a2d450",
-      "name": "Staten Island Expy @ Forest Ave ",
-      "lat": 40.6253,
-      "lng": -74.1779,
-      "is_online": true
-    },
-    {
       "id": "be732c0a-c4f8-4ae4-a751-1fc011f160e7",
       "name": "Hylan Blvd @ New Dorp Lane",
       "lat": 40.570469,
@@ -5572,13 +5565,6 @@
       "name": "QBB NOR @ 1 Ave",
       "lat": 40.76009,
       "lng": -73.961613,
-      "is_online": true
-    },
-    {
-      "id": "dfac53ae-0460-409d-8514-6db67de9aff3",
-      "name": "Bronx River Pkwy @ 233 St",
-      "lat": 40.89481,
-      "lng": -73.86174,
       "is_online": true
     },
     {
@@ -5631,10 +5617,10 @@
       "is_online": true
     },
     {
-      "id": "d7496b4f-f3b5-4a49-89d3-4212e0606205",
-      "name": "Gowanus Expy @ FT. Hamilton Pkwy",
-      "lat": 40.622258,
-      "lng": -74.021137,
+      "id": "874223a4-dc80-4764-8d91-1590cd3737d4",
+      "name": "FDR Dr @ 90 St",
+      "lat": 40.777422,
+      "lng": -73.942713,
       "is_online": true
     },
     {
@@ -5659,10 +5645,17 @@
       "is_online": true
     },
     {
-      "id": "7bbbaf2a-ca8d-4fa7-bcc9-bac5ac78d0b9",
-      "name": "Cross Island Pkwy @ 113 Ave",
-      "lat": 40.702317,
-      "lng": -73.727481,
+      "id": "d7496b4f-f3b5-4a49-89d3-4212e0606205",
+      "name": "Gowanus Expy @ FT. Hamilton Pkwy",
+      "lat": 40.622258,
+      "lng": -74.021137,
+      "is_online": true
+    },
+    {
+      "id": "a3058350-1552-459f-8379-2fd06895e70a",
+      "name": "Delancey St @ Bowery St ",
+      "lat": 40.720317,
+      "lng": -73.994016,
       "is_online": true
     },
     {
@@ -5677,6 +5670,13 @@
       "name": "West St @ Murray",
       "lat": 40.715249,
       "lng": -74.013364,
+      "is_online": true
+    },
+    {
+      "id": "7bbbaf2a-ca8d-4fa7-bcc9-bac5ac78d0b9",
+      "name": "Cross Island Pkwy @ 113 Ave",
+      "lat": 40.702317,
+      "lng": -73.727481,
       "is_online": true
     },
     {
@@ -5715,20 +5715,6 @@
       "is_online": true
     },
     {
-      "id": "874223a4-dc80-4764-8d91-1590cd3737d4",
-      "name": "FDR Dr @ 90 St",
-      "lat": 40.777422,
-      "lng": -73.942713,
-      "is_online": true
-    },
-    {
-      "id": "a3058350-1552-459f-8379-2fd06895e70a",
-      "name": "Delancey St @ Bowery St ",
-      "lat": 40.720317,
-      "lng": -73.994016,
-      "is_online": true
-    },
-    {
       "id": "fa287d30-44a9-48ef-90d6-5ab0a54eab15",
       "name": "Flatbush Ave and Atlantic Ave",
       "lat": 40.6832090346707,
@@ -5764,10 +5750,24 @@
       "is_online": true
     },
     {
+      "id": "d872e1a0-8c5f-47da-9469-bf40a3673ade",
+      "name": "BQE @ Queens Blvd",
+      "lat": 40.738762,
+      "lng": -73.901557,
+      "is_online": true
+    },
+    {
       "id": "958d42a3-2b29-490f-ad0b-473423ee51e9",
       "name": "MHB-32 Bklyn S URDW @ Anch",
       "lat": 40.702878,
       "lng": -73.98845,
+      "is_online": true
+    },
+    {
+      "id": "e777e4b4-25cb-4c39-98fc-8d6b25cf7de7",
+      "name": "Lexington Ave @ 53 St ",
+      "lat": 40.758387,
+      "lng": -73.971014,
       "is_online": true
     },
     {
@@ -5778,10 +5778,10 @@
       "is_online": true
     },
     {
-      "id": "9561ad5f-0eda-460b-ab12-41caa4e0a91e",
-      "name": "47 St Bet. 5 Ave @ Madison Ave- Manhattan",
-      "lat": 40.75632,
-      "lng": -73.9777487,
+      "id": "d83aed40-b117-424b-8caf-35c3afe82527",
+      "name": "East 60th St @ Queensboro Bridge Exit ",
+      "lat": 40.760807,
+      "lng": -73.962886,
       "is_online": true
     },
     {
@@ -5799,17 +5799,10 @@
       "is_online": true
     },
     {
-      "id": "e777e4b4-25cb-4c39-98fc-8d6b25cf7de7",
-      "name": "Lexington Ave @ 53 St ",
-      "lat": 40.758387,
-      "lng": -73.971014,
-      "is_online": true
-    },
-    {
-      "id": "d872e1a0-8c5f-47da-9469-bf40a3673ade",
-      "name": "BQE @ Queens Blvd",
-      "lat": 40.738762,
-      "lng": -73.901557,
+      "id": "d7ee32d6-895f-4e37-bdd9-f97b06b24f3d",
+      "name": "Tillary St @ Jay St",
+      "lat": 40.696073,
+      "lng": -73.987095,
       "is_online": true
     },
     {
@@ -5827,10 +5820,17 @@
       "is_online": true
     },
     {
-      "id": "d7ee32d6-895f-4e37-bdd9-f97b06b24f3d",
-      "name": "Tillary St @ Jay St",
-      "lat": 40.696073,
-      "lng": -73.987095,
+      "id": "90f5542f-c3cf-4df2-a9b0-27a85606d659",
+      "name": "Flatbush Ave@ 6 Ave",
+      "lat": 40.6793036647623,
+      "lng": -73.974552154541,
+      "is_online": true
+    },
+    {
+      "id": "9561ad5f-0eda-460b-ab12-41caa4e0a91e",
+      "name": "47 St Bet. 5 Ave @ Madison Ave- Manhattan",
+      "lat": 40.75632,
+      "lng": -73.9777487,
       "is_online": true
     },
     {
@@ -5838,13 +5838,6 @@
       "name": "C2-GE-13-EB_at_Prospect_Expy-Ex24",
       "lat": 40.666733,
       "lng": -73.995508,
-      "is_online": true
-    },
-    {
-      "id": "d83aed40-b117-424b-8caf-35c3afe82527",
-      "name": "East 60th St @ Queensboro Bridge Exit ",
-      "lat": 40.760807,
-      "lng": -73.962886,
       "is_online": true
     },
     {
@@ -5869,24 +5862,17 @@
       "is_online": true
     },
     {
-      "id": "e6a7fd91-8669-4c27-a8d8-8a6941b62759",
-      "name": "Flushing Bridge",
-      "lat": 40.762558,
-      "lng": -73.83709,
-      "is_online": true
-    },
-    {
-      "id": "a95f7916-24ee-4d7e-bc71-6f9f1e009f23",
-      "name": "Grand Concourse @ 161 St",
-      "lat": 40.826849,
-      "lng": -73.922609,
-      "is_online": true
-    },
-    {
       "id": "547cd268-58f9-4a84-a235-dbaa0432d79a",
       "name": "South Street @ Pike Street",
       "lat": 40.709853,
       "lng": -73.991746,
+      "is_online": true
+    },
+    {
+      "id": "e6a7fd91-8669-4c27-a8d8-8a6941b62759",
+      "name": "Flushing Bridge",
+      "lat": 40.762558,
+      "lng": -73.83709,
       "is_online": true
     },
     {
@@ -5925,6 +5911,13 @@
       "is_online": true
     },
     {
+      "id": "aa85b894-336d-42bb-9801-0359e452f845",
+      "name": "1 Ave @ 62 St",
+      "lat": 40.761501,
+      "lng": -73.960542,
+      "is_online": true
+    },
+    {
       "id": "f4633287-e3eb-463e-a73c-0917e6243c5b",
       "name": " Belt Pkwy @  Guy R Brewer Blvd ",
       "lat": 40.66674,
@@ -5936,13 +5929,6 @@
       "name": "6 Ave @ 58 St",
       "lat": 40.765024,
       "lng": -73.976689,
-      "is_online": true
-    },
-    {
-      "id": "aa85b894-336d-42bb-9801-0359e452f845",
-      "name": "1 Ave @ 62 St",
-      "lat": 40.761501,
-      "lng": -73.960542,
       "is_online": true
     },
     {
@@ -5964,6 +5950,13 @@
       "name": "C2-GE-12_W_WB_at_26th St-Ex23",
       "lat": 40.661152,
       "lng": -74.000813,
+      "is_online": true
+    },
+    {
+      "id": "a95f7916-24ee-4d7e-bc71-6f9f1e009f23",
+      "name": "Grand Concourse @ 161 St",
+      "lat": 40.826849,
+      "lng": -73.922609,
       "is_online": true
     },
     {
@@ -5995,17 +5988,17 @@
       "is_online": true
     },
     {
-      "id": "b59bd3d2-0d72-4a65-8316-e79491c622e3",
-      "name": "Adams St @ Willoughby St",
-      "lat": 40.692336,
-      "lng": -73.988893,
-      "is_online": true
-    },
-    {
       "id": "e184e99b-6bbd-4dd7-a36b-ad17ca50ad36",
       "name": "Sands St @ Jay St - quad - ptz - 149.26",
       "lat": 40.699972,
       "lng": -73.986858,
+      "is_online": true
+    },
+    {
+      "id": "b5cf34ce-697e-42a1-b22f-8eb2c1f3e79e",
+      "name": "1 Ave @ E. Houston St",
+      "lat": 40.723043,
+      "lng": -73.988592,
       "is_online": true
     },
     {
@@ -6023,10 +6016,10 @@
       "is_online": true
     },
     {
-      "id": "b5cf34ce-697e-42a1-b22f-8eb2c1f3e79e",
-      "name": "1 Ave @ E. Houston St",
-      "lat": 40.723043,
-      "lng": -73.988592,
+      "id": "e3747738-4474-4c7b-ab2e-95c69945d302",
+      "name": "Belt Pkwy @ Avenue X",
+      "lat": 40.616777,
+      "lng": -73.89746,
       "is_online": true
     },
     {
@@ -6034,6 +6027,13 @@
       "name": "C1-MDE-11-NB_at_W.179th_St-Ex8",
       "lat": 40.855126,
       "lng": -73.918007,
+      "is_online": true
+    },
+    {
+      "id": "b59bd3d2-0d72-4a65-8316-e79491c622e3",
+      "name": "Adams St @ Willoughby St",
+      "lat": 40.692336,
+      "lng": -73.988893,
       "is_online": true
     },
     {
@@ -6058,6 +6058,13 @@
       "is_online": true
     },
     {
+      "id": "e4800abb-4eac-414e-b47e-5dd773bf0b90",
+      "name": "Richmond Ave @ Forest Hills Rd",
+      "lat": 40.57093,
+      "lng": -74.169764,
+      "is_online": true
+    },
+    {
       "id": "b331d9d1-c081-4476-8302-83445ac196e7",
       "name": "Dyer Ave @ 42 Street",
       "lat": 40.7589811180163,
@@ -6065,24 +6072,10 @@
       "is_online": true
     },
     {
-      "id": "e3747738-4474-4c7b-ab2e-95c69945d302",
-      "name": "Belt Pkwy @ Avenue X",
-      "lat": 40.616777,
-      "lng": -73.89746,
-      "is_online": true
-    },
-    {
       "id": "e348f285-d668-44a0-9d45-b3006f4ced6b",
       "name": "Victory Blvd @ Jersey St",
       "lat": 40.635735,
       "lng": -74.083777,
-      "is_online": true
-    },
-    {
-      "id": "e4800abb-4eac-414e-b47e-5dd773bf0b90",
-      "name": "Richmond Ave @ Forest Hills Rd",
-      "lat": 40.57093,
-      "lng": -74.169764,
       "is_online": true
     },
     {
@@ -6107,17 +6100,10 @@
       "is_online": true
     },
     {
-      "id": "d24b0435-67e7-498a-91f6-f3a65bd86be2",
-      "name": "Bruckner Expy @ Wilkinson Ave",
-      "lat": 40.851659,
-      "lng": -73.826704,
-      "is_online": true
-    },
-    {
-      "id": "c61490de-9ab7-4321-919c-cf8ad9ca5100",
-      "name": "2 Ave @ 59 St (QBB)",
-      "lat": 40.760978,
-      "lng": -73.964082,
+      "id": "a8389158-7e9c-4e57-8127-841f710582f8",
+      "name": "Linden Blvd @ Pennsylvania Ave",
+      "lat": 40.658591,
+      "lng": -73.890605,
       "is_online": true
     },
     {
@@ -6142,10 +6128,10 @@
       "is_online": true
     },
     {
-      "id": "a69c70f4-cedf-440c-83f7-743e7a158d09",
-      "name": "11 Ave @ W 40 St",
-      "lat": 40.759495,
-      "lng": -73.999098,
+      "id": "d24b0435-67e7-498a-91f6-f3a65bd86be2",
+      "name": "Bruckner Expy @ Wilkinson Ave",
+      "lat": 40.851659,
+      "lng": -73.826704,
       "is_online": true
     },
     {
@@ -6153,13 +6139,6 @@
       "name": "Hamilton Ave @ Hamilton PL @ 15 St (S SR)",
       "lat": 40.669085,
       "lng": -73.997168,
-      "is_online": true
-    },
-    {
-      "id": "a8389158-7e9c-4e57-8127-841f710582f8",
-      "name": "Linden Blvd @ Pennsylvania Ave",
-      "lat": 40.658591,
-      "lng": -73.890605,
       "is_online": true
     },
     {
@@ -6184,10 +6163,24 @@
       "is_online": true
     },
     {
+      "id": "c61490de-9ab7-4321-919c-cf8ad9ca5100",
+      "name": "2 Ave @ 59 St (QBB)",
+      "lat": 40.760978,
+      "lng": -73.964082,
+      "is_online": true
+    },
+    {
       "id": "c75333e2-1a9f-465d-8885-39b9c01e6fb4",
       "name": "C2-PE-04-Ctr_at_9th_Ave-Ex4",
       "lat": 40.656004,
       "lng": -73.980776,
+      "is_online": true
+    },
+    {
+      "id": "a69c70f4-cedf-440c-83f7-743e7a158d09",
+      "name": "11 Ave @ W 40 St",
+      "lat": 40.759495,
+      "lng": -73.999098,
       "is_online": true
     },
     {
@@ -6212,10 +6205,10 @@
       "is_online": true
     },
     {
-      "id": "ebd920f9-8522-4ae7-af8f-b887256fdaa1",
-      "name": "Amboy Rd @ Annadale Rd",
-      "lat": 40.53598,
-      "lng": -74.180867,
+      "id": "dc0cb00c-0b2e-4851-9f8a-67954e4adbdb",
+      "name": "Roebling St @ South 4 St",
+      "lat": 40.710749,
+      "lng": -73.959917,
       "is_online": true
     },
     {
@@ -6247,6 +6240,20 @@
       "is_online": true
     },
     {
+      "id": "d1363c77-e061-4414-be82-e6d749254859",
+      "name": "Madison Ave @ 42 St",
+      "lat": 40.7528121596316,
+      "lng": -73.9792838595713,
+      "is_online": true
+    },
+    {
+      "id": "e6c39111-6d28-45bb-9698-509699e78b8f",
+      "name": "Woodhaven Blvd @ 101 Ave",
+      "lat": 40.6841,
+      "lng": -73.8463,
+      "is_online": true
+    },
+    {
       "id": "d4338b6b-ddf6-41e9-9a64-1f0dd0b8ebdf",
       "name": "Boston Rd. @ E 169 St",
       "lat": 40.831378,
@@ -6254,24 +6261,10 @@
       "is_online": true
     },
     {
-      "id": "e438c68c-c1e4-4fc1-9d1e-28cab8acb42a",
-      "name": "Henry Hudson Pkwy @ 70 St",
-      "lat": 40.779679,
-      "lng": -73.988462,
-      "is_online": true
-    },
-    {
-      "id": "dc0cb00c-0b2e-4851-9f8a-67954e4adbdb",
-      "name": "Roebling St @ South 4 St",
-      "lat": 40.710749,
-      "lng": -73.959917,
-      "is_online": true
-    },
-    {
-      "id": "df527f8d-1d60-4c90-9b22-badbb87e469d",
-      "name": "Furman St @ Joralemon St",
-      "lat": 40.693905,
-      "lng": -73.999247,
+      "id": "ebd920f9-8522-4ae7-af8f-b887256fdaa1",
+      "name": "Amboy Rd @ Annadale Rd",
+      "lat": 40.53598,
+      "lng": -74.180867,
       "is_online": true
     },
     {
@@ -6289,10 +6282,10 @@
       "is_online": true
     },
     {
-      "id": "d1363c77-e061-4414-be82-e6d749254859",
-      "name": "Madison Ave @ 42 St",
-      "lat": 40.7528121596316,
-      "lng": -73.9792838595713,
+      "id": "df527f8d-1d60-4c90-9b22-badbb87e469d",
+      "name": "Furman St @ Joralemon St",
+      "lat": 40.693905,
+      "lng": -73.999247,
       "is_online": true
     },
     {
@@ -6324,17 +6317,17 @@
       "is_online": true
     },
     {
+      "id": "e438c68c-c1e4-4fc1-9d1e-28cab8acb42a",
+      "name": "Henry Hudson Pkwy @ 70 St",
+      "lat": 40.779679,
+      "lng": -73.988462,
+      "is_online": true
+    },
+    {
       "id": "dd6b80d0-dad3-42a3-8b70-7cc963105027",
       "name": "C5-BQE-38_E_at_Broadway",
       "lat": 40.7487485,
       "lng": -73.895909,
-      "is_online": true
-    },
-    {
-      "id": "e6c39111-6d28-45bb-9698-509699e78b8f",
-      "name": "Woodhaven Blvd @ 101 Ave",
-      "lat": 40.6841,
-      "lng": -73.8463,
       "is_online": true
     },
     {
@@ -6366,6 +6359,13 @@
       "is_online": true
     },
     {
+      "id": "e229e0fd-559b-4c1e-bcba-ac23db1d01e3",
+      "name": "6 Ave @ 57 St",
+      "lat": 40.7643348872061,
+      "lng": -73.9772018595711,
+      "is_online": true
+    },
+    {
       "id": "f6ca5824-45da-48a9-8268-2725eed58b79",
       "name": "Fordham Rd @  Grand Concourse",
       "lat": 40.862444,
@@ -6387,24 +6387,10 @@
       "is_online": true
     },
     {
-      "id": "eec11fee-fc83-41c1-a9e9-5926d3ce0459",
-      "name": "Richmond Ave @ Draper Pl",
-      "lat": 40.592668,
-      "lng": -74.163322,
-      "is_online": true
-    },
-    {
       "id": "ec9ffb62-e3bf-4352-8bcf-7c9adf5fbe9c",
       "name": "8th Ave @ 31st St",
       "lat": 40.750297,
       "lng": -73.99483,
-      "is_online": true
-    },
-    {
-      "id": "e229e0fd-559b-4c1e-bcba-ac23db1d01e3",
-      "name": "6 Ave @ 57 St",
-      "lat": 40.7643348872061,
-      "lng": -73.9772018595711,
       "is_online": true
     },
     {
@@ -6450,6 +6436,13 @@
       "is_online": true
     },
     {
+      "id": "eec11fee-fc83-41c1-a9e9-5926d3ce0459",
+      "name": "Richmond Ave @ Draper Pl",
+      "lat": 40.592668,
+      "lng": -74.163322,
+      "is_online": true
+    },
+    {
       "id": "dd80055d-ae29-469e-bce5-bf62228a3178",
       "name": "WBB - 16 SOR-4 @ Kent Ave South",
       "lat": 40.712193,
@@ -6457,10 +6450,10 @@
       "is_online": true
     },
     {
-      "id": "eafc65f5-6ff9-4203-905f-3995b9fbc9eb",
-      "name": "1 Ave @ 23 St",
-      "lat": 40.7368873405677,
-      "lng": -73.9785319648825,
+      "id": "83bf2591-579d-415b-a0d4-fe39868b46d1",
+      "name": "8 Ave @ 42 St",
+      "lat": 40.7572405048358,
+      "lng": -73.9897804546602,
       "is_online": true
     },
     {
@@ -6471,17 +6464,17 @@
       "is_online": true
     },
     {
-      "id": "e7c0ccc5-bf19-453f-a5cd-c02b9feb2123",
-      "name": "Drumgoogle Rd E @ Wainwright Ave",
-      "lat": 40.55919,
-      "lng": -74.171699,
+      "id": "ea36992f-a3bf-4cce-8942-05ff04e2ae5f",
+      "name": "Park Ave @ 23 St",
+      "lat": 40.740189,
+      "lng": -73.986363,
       "is_online": true
     },
     {
-      "id": "f2029d59-52c0-44b9-8030-90e03f710f8f",
-      "name": "Richmond Ave @ Amboy Rd - quad - ptz - 1.218",
-      "lat": 40.54332,
-      "lng": -74.16428,
+      "id": "eafc65f5-6ff9-4203-905f-3995b9fbc9eb",
+      "name": "1 Ave @ 23 St",
+      "lat": 40.7368873405677,
+      "lng": -73.9785319648825,
       "is_online": true
     },
     {
@@ -6510,13 +6503,6 @@
       "name": "5 Ave @ 84 St",
       "lat": 40.780233,
       "lng": -73.961397,
-      "is_online": true
-    },
-    {
-      "id": "ea36992f-a3bf-4cce-8942-05ff04e2ae5f",
-      "name": "Park Ave @ 23 St",
-      "lat": 40.740189,
-      "lng": -73.986363,
       "is_online": true
     },
     {
@@ -6555,10 +6541,17 @@
       "is_online": true
     },
     {
-      "id": "83bf2591-579d-415b-a0d4-fe39868b46d1",
-      "name": "8 Ave @ 42 St",
-      "lat": 40.7572405048358,
-      "lng": -73.9897804546602,
+      "id": "e7c0ccc5-bf19-453f-a5cd-c02b9feb2123",
+      "name": "Drumgoogle Rd E @ Wainwright Ave",
+      "lat": 40.55919,
+      "lng": -74.171699,
+      "is_online": true
+    },
+    {
+      "id": "f2029d59-52c0-44b9-8030-90e03f710f8f",
+      "name": "Richmond Ave @ Amboy Rd - quad - ptz - 1.218",
+      "lat": 40.54332,
+      "lng": -74.16428,
       "is_online": true
     },
     {
@@ -6566,13 +6559,6 @@
       "name": "Vanderbilt Ave @ E 45 St",
       "lat": 40.754297,
       "lng": -73.976936,
-      "is_online": true
-    },
-    {
-      "id": "f9ed4dbb-7dd1-4b0c-80df-7f5586109599",
-      "name": "Queens Midtown Tunnel @ 35 St exit",
-      "lat": 40.746038,
-      "lng": -73.976804,
       "is_online": true
     },
     {
@@ -6590,17 +6576,17 @@
       "is_online": true
     },
     {
-      "id": "ed12f2da-9f65-44f0-a162-123c412716c6",
-      "name": "Canal Street @ Allen Street",
-      "lat": 40.7150861999536,
-      "lng": -73.9925114202795,
-      "is_online": true
-    },
-    {
       "id": "f6799b6f-b7f9-451b-8c7a-eacc9e8c36a8",
       "name": "Lenox Ave @ 135 St",
       "lat": 40.814104,
       "lng": -73.94086,
+      "is_online": true
+    },
+    {
+      "id": "f9ed4dbb-7dd1-4b0c-80df-7f5586109599",
+      "name": "Queens Midtown Tunnel @ 35 St exit",
+      "lat": 40.746038,
+      "lng": -73.976804,
       "is_online": true
     },
     {
@@ -6615,13 +6601,6 @@
       "name": "FDR @ E 127 St",
       "lat": 40.803143,
       "lng": -73.930444,
-      "is_online": true
-    },
-    {
-      "id": "fbaafcae-6f48-46ab-b6c7-b8919bcd5986",
-      "name": "Flatbush Ave @ Kings Hwy",
-      "lat": 40.622374,
-      "lng": -73.936664,
       "is_online": true
     },
     {
@@ -6646,6 +6625,13 @@
       "is_online": true
     },
     {
+      "id": "ed12f2da-9f65-44f0-a162-123c412716c6",
+      "name": "Canal Street @ Allen Street",
+      "lat": 40.7150861999536,
+      "lng": -73.9925114202795,
+      "is_online": true
+    },
+    {
       "id": "f4e822f7-d2a2-4146-851c-04b2fa6d5265",
       "name": "5 Ave @ 42 St",
       "lat": 40.7534920464028,
@@ -6657,6 +6643,13 @@
       "name": "Cross Island Pkwy @ West Alley Rd",
       "lat": 40.751127,
       "lng": -73.742662,
+      "is_online": true
+    },
+    {
+      "id": "fbaafcae-6f48-46ab-b6c7-b8919bcd5986",
+      "name": "Flatbush Ave @ Kings Hwy",
+      "lat": 40.622374,
+      "lng": -73.936664,
       "is_online": true
     },
     {
@@ -6674,6 +6667,20 @@
       "is_online": true
     },
     {
+      "id": "b6847d0c-ee18-409e-a3b8-e68f8365047c",
+      "name": "West St @ Clarkson",
+      "lat": 40.729832,
+      "lng": -74.010658,
+      "is_online": true
+    },
+    {
+      "id": "f0e5c9aa-7700-4918-834f-c106189bde4b",
+      "name": "1 Ave @ 42 St",
+      "lat": 40.7488254014022,
+      "lng": -73.9698439596283,
+      "is_online": true
+    },
+    {
       "id": "ed670675-55d7-43e9-ac88-29f1290b843b",
       "name": "Woodhaven Blvd @ Myrtle Ave",
       "lat": 40.702613,
@@ -6688,17 +6695,17 @@
       "is_online": true
     },
     {
-      "id": "f0e5c9aa-7700-4918-834f-c106189bde4b",
-      "name": "1 Ave @ 42 St",
-      "lat": 40.7488254014022,
-      "lng": -73.9698439596283,
+      "id": "e4542be1-fe19-4efa-a25e-0d0c1065c8a2",
+      "name": "58 St @ QBB UL Approach",
+      "lat": 40.75959,
+      "lng": -73.96396,
       "is_online": true
     },
     {
-      "id": "b6847d0c-ee18-409e-a3b8-e68f8365047c",
-      "name": "West St @ Clarkson",
-      "lat": 40.729832,
-      "lng": -74.010658,
+      "id": "f06979b2-3497-4330-9882-a06c8a442b7c",
+      "name": "6 Ave @ 34 St",
+      "lat": 40.749808,
+      "lng": -73.987746,
       "is_online": true
     },
     {
@@ -6737,6 +6744,13 @@
       "is_online": true
     },
     {
+      "id": "fee01ae5-3f35-4fe1-a236-417d43b64101",
+      "name": "Beach Channel Dr @ Beach 116 St",
+      "lat": 40.58174,
+      "lng": -73.838443,
+      "is_online": true
+    },
+    {
       "id": "ffae5a99-c403-41aa-9985-0633aee4aeff",
       "name": "Henry Hudson pkwy @ Exit 14 ,165 St/ GWB  ramp",
       "lat": 40.84148,
@@ -6748,13 +6762,6 @@
       "name": "8 Ave @ 34 St",
       "lat": 40.7521973661027,
       "lng": -73.9934562042021,
-      "is_online": true
-    },
-    {
-      "id": "fee01ae5-3f35-4fe1-a236-417d43b64101",
-      "name": "Beach Channel Dr @ Beach 116 St",
-      "lat": 40.58174,
-      "lng": -73.838443,
       "is_online": true
     },
     {
@@ -6779,10 +6786,10 @@
       "is_online": true
     },
     {
-      "id": "e4542be1-fe19-4efa-a25e-0d0c1065c8a2",
-      "name": "58 St @ QBB UL Approach",
-      "lat": 40.75959,
-      "lng": -73.96396,
+      "id": "fd82a010-c29e-4bcb-8d70-dd2204879a97",
+      "name": "Water St @ Whitehall",
+      "lat": 40.702389,
+      "lng": -74.012806,
       "is_online": true
     },
     {
@@ -6790,6 +6797,13 @@
       "name": "LIE @ Oceania St",
       "lat": 40.7458,
       "lng": -73.767759,
+      "is_online": true
+    },
+    {
+      "id": "fdb5054c-08b7-4a84-91cb-b61aa890d8b0",
+      "name": "BQE @ Vander Voort Ave",
+      "lat": 40.72395,
+      "lng": -73.937599,
       "is_online": true
     },
     {
@@ -6807,24 +6821,10 @@
       "is_online": true
     },
     {
-      "id": "fdb5054c-08b7-4a84-91cb-b61aa890d8b0",
-      "name": "BQE @ Vander Voort Ave",
-      "lat": 40.72395,
-      "lng": -73.937599,
-      "is_online": true
-    },
-    {
       "id": "fec41cf4-e167-48ae-9d40-785d8e86078d",
       "name": "MHB-16 Manhattan Colonade Entr",
       "lat": 40.716139,
       "lng": -73.996063,
-      "is_online": true
-    },
-    {
-      "id": "fd82a010-c29e-4bcb-8d70-dd2204879a97",
-      "name": "Water St @ Whitehall",
-      "lat": 40.702389,
-      "lng": -74.012806,
       "is_online": true
     },
     {
